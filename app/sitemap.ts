@@ -15,6 +15,7 @@ import { breedsByAnimal, BREED_CONTENT_UPDATED } from "./data/breeds";
 import { FOODS } from "./data/foods";
 import { VACCINE_PAGES } from "./data/vaccine-schedules";
 import { BREED_LISTS, MIX_HUBS } from "./data/breeds/lists";
+import { STAT_ARTICLES } from "./data/statistics";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://hushku.app";
 /** When the site's own pages last changed. Update it when they change, not on every build. */
@@ -204,6 +205,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // One entry per URL: the generated routes win over any hand-listed duplicate.
   const collectionRoutes: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/statistics`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) },
+    ...STAT_ARTICLES.map((a) => ({ url: `${BASE_URL}/statistics/${a.slug}`, changeFrequency: "monthly" as const, priority: 0.9, lastModified: new Date(a.updated) })),
     { url: `${BASE_URL}/breeds/mixes`, changeFrequency: "monthly" as const, priority: 0.9, lastModified: new Date(BREED_CONTENT_UPDATED) },
     { url: `${BASE_URL}/breeds/statistics`, changeFrequency: "monthly" as const, priority: 0.9, lastModified: new Date(BREED_CONTENT_UPDATED) },
     ...BREED_LISTS.map((l) => ({ url: `${BASE_URL}/breeds/lists/${l.slug}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) })),

@@ -58,6 +58,8 @@ const theList = (items: string[]) => sentenceList(items.map((i) => `the ${i}`));
 const sentenceList = (items: string[]) =>
   items.length <= 1 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+/** "Jack Chi" -> "Jack Chis", "Australian Shepherd Pit Bull Mix" -> "...Mixes". */
+const plural = (n: string) => (/(s|x|z|ch|sh)$/i.test(n) ? `${n}es` : `${n}s`);
 
 function groupNoun(group: string | null | undefined) {
   if (!group) return "dog";
@@ -120,7 +122,7 @@ export function generateBreedContent(b: BreedDoc): BreedContent {
   const about: string[] = [];
   if (isMix) {
     about.push(
-      `The ${name} is a cross between ${theList(parents.map((p) => p.name))}.${note?.p ? ` ${note.p}` : ""} ${vary(slug, "mix", ["As with any mix, puppies can take after either parent, so size, coat and temperament vary more than in a pedigree breed.", `No two ${name}s are quite alike: a puppy may lean towards one parent in looks and the other in temperament.`, `Because it is a cross rather than a fixed breed, the best guide to a puppy is meeting both parents.`])}`
+      `The ${name} is a cross between ${theList(parents.map((p) => p.name))}.${note?.p ? ` ${note.p}` : ""} ${vary(slug, "mix", ["As with any mix, puppies can take after either parent, so size, coat and temperament vary more than in a pedigree breed.", `No two ${plural(name)} are quite alike: a puppy may lean towards one parent in looks and the other in temperament.`, `Because it is a cross rather than a fixed breed, the best guide to a puppy is meeting both parents.`])}`
     );
   } else if (note?.p) {
     about.push(note.p);
@@ -135,17 +137,17 @@ export function generateBreedContent(b: BreedDoc): BreedContent {
   const family = {
     low: vary(slug, "fam", [`The ${name} is loyal but not clingy, and shows affection on its own terms.`, `Affection is quiet and understated with this ${isMix ? "mix" : "breed"}; it bonds closely but isn't a lap dog.`]),
     mid: vary(slug, "fam", [`The ${name} is affectionate with its family while keeping some independence.`, `Expect a dog that enjoys company but is also happy to settle on its own.`]),
-    high: vary(slug, "fam", [`The ${name} is very affectionate and likes to be close to its people.`, `This is a people-focused dog that wants to be part of whatever the family is doing.`, `Most ${name}s attach strongly to their family and follow them from room to room.`]),
+    high: vary(slug, "fam", [`The ${name} is very affectionate and likes to be close to its people.`, `This is a people-focused dog that wants to be part of whatever the family is doing.`, `Most ${plural(name)} attach strongly to their family and follow them from room to room.`]),
   };
   const kids = {
     low: `With children it can be less tolerant, so it suits homes with older, calm kids and supervised contact.`,
     mid: vary(slug, "kidm", [`It generally does well with children when it has been raised around them and play is supervised.`, `Around children it is usually fine, especially if it grew up with them.`, `It can live happily with children who know to give a dog space.`]),
-    high: vary(slug, "kids", [`It is usually patient with children, though supervision is still wise with any dog.`, `Families with children often find it gentle and tolerant, provided kids learn to respect its space.`, `Children tend to be a highlight for the ${name}, which is usually tolerant of noise and fuss.`, `With kids it is generally easygoing, and many ${name}s become a child's constant shadow.`]),
+    high: vary(slug, "kids", [`It is usually patient with children, though supervision is still wise with any dog.`, `Families with children often find it gentle and tolerant, provided kids learn to respect its space.`, `Children tend to be a highlight for the ${name}, which is usually tolerant of noise and fuss.`, `With kids it is generally easygoing, and many ${plural(name)} become a child's constant shadow.`]),
   };
   const strangers = {
     low: vary(slug, "str", [`It tends to be wary of strangers, which makes it a natural watchdog but means socialisation matters from puppyhood.`, `New people are met with caution rather than enthusiasm.`]),
     mid: `With strangers it is polite rather than effusive and warms up given time.`,
-    high: vary(slug, "str", [`Most ${name}s greet visitors as friends, so don't count on it as a guard dog.`, `It is outgoing with new people and rarely shy.`]),
+    high: vary(slug, "str", [`Most ${plural(name)} greet visitors as friends, so don't count on it as a guard dog.`, `It is outgoing with new people and rarely shy.`]),
   };
   const otherDogs = {
     low: `It can be selective with other dogs, so introductions should be slow and on neutral ground.`,
@@ -238,7 +240,7 @@ export function generateBreedContent(b: BreedDoc): BreedContent {
   const heavy = (b.weightKg ?? 0) >= 30;
   if (note?.p) faqs.push({ q: isMix ? `Why was the ${name} bred?` : `What was the ${name} originally bred for?`, a: firstSentence(note.p) + (isMix ? ` Puppies can take after either the ${parents.map((p) => p.name).join(" or the ")}.` : note.k ? ` Today, ${note.k.charAt(0).toLowerCase()}${note.k.slice(1)}` : "") });
   else if (isMix) faqs.push({ q: `What two breeds make ${an(name)} ${name}?`, a: `The ${name} is a cross between ${theList(parents.map((p) => p.name))}. ${parents.filter((p) => p.summary).map((p) => `About the ${p.name}: ${p.summary}`).join(" ")}`.trim() });
-  if (health.length && !/^generally robust/.test(health[0])) faqs.push({ q: `What health problems do ${name}s have?`, a: `${cap(sentenceList(health.slice(0, 5)))} are the conditions most associated with the ${isMix ? `${name} and its parent breeds` : name}.${screening.length ? ` Ask a breeder for the parents' ${sentenceList(screening)} before you commit.` : ""}` });
+  if (health.length && !/^generally robust/.test(health[0])) faqs.push({ q: `What health problems do ${plural(name)} have?`, a: `${cap(sentenceList(health.slice(0, 5)))} are the conditions most associated with the ${isMix ? `${name} and its parent breeds` : name}.${screening.length ? ` Ask a breeder for the parents' ${sentenceList(screening)} before you commit.` : ""}` });
   if (lvl(s.kidFriendly)) {
     const k = lvl(s.kidFriendly)!;
     const sizeNote = heavy && (s.energy ?? 0) >= 4 ? ` At ${b.weight ?? "its size"}, an excited adult can knock over a small child, so teach calm greetings early.` : heavy ? ` Its size means play with small children should be supervised.` : (b.size === "Small") ? ` Small dogs can be hurt by rough handling, so teach children to sit on the floor to hold it.` : "";
@@ -261,6 +263,7 @@ export function generateBreedContent(b: BreedDoc): BreedContent {
     ].filter(Boolean) as string[];
     faqs.push({ q: `Is the ${name} a good dog for first-time owners?`, a: novice === "low" || demanding ? `It is usually better with an experienced owner${reasons.length ? `, because of ${sentenceList(reasons)}` : ""}. A first-time owner who still wants one should budget for a training class from day one.` : novice === "high" ? `It can be. ${reasons.length ? `Plan for ${sentenceList(reasons)}, but` : "Like any dog, it needs consistent training, but"} it is one of the easier ${isMix ? "mixes" : "breeds"} to start with.` : `It can work for a well-prepared first-time owner.${reasons.length ? ` The main challenges are ${sentenceList(reasons)}.` : ""}` });
   }
+  if (b.lifeSpan) faqs.push({ q: `How long do ${plural(name)} live?`, a: `The typical ${name} lifespan is ${b.lifeSpan}.${(b.weightKg ?? 0) >= 40 ? " Like most large and giant dogs, it tends toward the shorter end of that range." : (b.weightKg ?? 99) <= 10 ? " Small dogs tend to be long-lived, and many reach the upper end of that range." : ""}${health.length && !/^generally robust/.test(health[0]) ? ` The health issue to know about first is ${health[0]}, so ask your vet what to watch for.` : " Yearly vet checks, a healthy weight and dental care give it the best chance of a long life."}` });
   if (b.height || b.weight) faqs.push({ q: `How big does ${an(name)} ${name} get?`, a: `Adults typically ${[b.height && `stand ${b.height}`, b.weight && `weigh ${b.weight}`].filter(Boolean).join(" and ")}${kg}, which makes it ${an(size)} ${size} dog. ${isMix ? "Mixes vary more than pedigrees, so the parents' size is the best guide." : "Males are usually larger than females."}` });
 
   return { lead, sections, goodFit, thinkTwice, health: /^generally robust/.test(health[0] ?? "") ? [] : health, parents, faqs, noviceScore: demanding && s.goodForNovice !== null ? Math.min(s.goodForNovice, 3) : s.goodForNovice };

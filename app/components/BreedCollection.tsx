@@ -127,6 +127,7 @@ export default function BreedCollection({
           {related.length ? (
             <div className="flex flex-col gap-4">
               <h2 className={h2}>More breed lists</h2>
+              <p className={body}><Link href="/breeds/mixes" className="font-medium text-label underline underline-offset-[3px]">Mixed-breed guide</Link> · <Link href="/breeds/statistics" className="font-medium text-label underline underline-offset-[3px]">Dog breed statistics</Link></p>
               <ul className="flex flex-wrap gap-2">
                 {related.map((r) => (
                   <li key={r.href}><Link href={r.href} className="inline-flex min-h-11 items-center rounded-full bg-white px-4 text-[15px] font-medium text-label ring-1 ring-separator hover:bg-surface">{r.label}</Link></li>

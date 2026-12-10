@@ -204,6 +204,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // One entry per URL: the generated routes win over any hand-listed duplicate.
   const collectionRoutes: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/breeds/mixes`, changeFrequency: "monthly" as const, priority: 0.9, lastModified: new Date(BREED_CONTENT_UPDATED) },
+    { url: `${BASE_URL}/breeds/statistics`, changeFrequency: "monthly" as const, priority: 0.9, lastModified: new Date(BREED_CONTENT_UPDATED) },
     ...BREED_LISTS.map((l) => ({ url: `${BASE_URL}/breeds/lists/${l.slug}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) })),
     ...MIX_HUBS.map((h) => ({ url: `${BASE_URL}/breeds/mixes/${h.slug}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) })),
   ];

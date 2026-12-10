@@ -104,6 +104,7 @@ export default async function AnimalBreedsPage({ params }: { params: Promise<{ a
             </div>
             <div className="flex flex-col gap-4">
               <h2 className="text-[26px] leading-[1.2] font-semibold tracking-[-0.01em] text-label">Mixes by parent breed</h2>
+              <p className="text-[15px] leading-[22px] text-label-2"><Link href="/breeds/mixes" className="font-medium text-label underline underline-offset-[3px]">Mixed-breed guide</Link> · <Link href="/breeds/statistics" className="font-medium text-label underline underline-offset-[3px]">Dog breed statistics</Link></p>
               <ul className="flex flex-wrap gap-2">
                 {MIX_HUBS.map((h) => (
                   <li key={h.slug}><Link href={`/breeds/mixes/${h.slug}`} className="inline-flex min-h-11 items-center rounded-full bg-surface px-4 text-[15px] font-medium text-label hover:bg-separator">{h.title}</Link></li>

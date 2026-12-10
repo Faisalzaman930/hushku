@@ -12,6 +12,7 @@ import { generateBreedContent, generateCatContent } from "../../../data/breeds/c
 import { relatedDogs, relatedCats, mixesOf } from "../../../data/breeds/related";
 import type { BreedDoc, CatBreedDoc, BreedScores, CatScores, AnyBreed } from "../../../data/breeds";
 import { comparisonsFor } from "../../../data/breeds/comparisons";
+import { dogTitle, dogDescription, DOG_ALIASES, parentNames } from "../../../data/breeds/seo";
 
 function clamp(text: string, max: number) {
   if (text.length <= max) return text;
@@ -37,19 +38,27 @@ export async function generateMetadata({ params }: { params: Promise<{ animal: s
   const canonicalUrl = `https://hushku.app/breeds/${animal}/${slug}`;
   const ogImage = breed.image ? `https://hushku.app${breed.image}` : `https://hushku.app/og.png`;
 
-  // Titles stay within ~60 characters and descriptions within 155, so Google shows them whole.
-  const variants = [
-    `${breed.name}: Temperament, Care & Health | Hushku`,
-    `${breed.name} Breed Guide: Temperament & Care | Hushku`,
-    `${breed.name} Breed Guide | Hushku`,
-    `${breed.name} | Hushku`,
-  ];
-  const title = variants.find((t) => t.length <= 60) ?? variants[variants.length - 1];
-  const health = content.health.slice(0, 2);
-  const description = clamp(
-    `${content.lead}${health.length ? ` Known health risks include ${health.join(" and ")}.` : ""} Temperament, exercise, grooming and FAQs.`,
-    155
-  );
+  // Titles stay within ~60 characters and descriptions within 160, so Google shows them whole.
+  // Dogs lead with the cross and the size/lifespan numbers people search for (see data/breeds/seo.ts).
+  let title: string;
+  let description: string;
+  if (isCat) {
+    const variants = [
+      `${breed.name}: Temperament, Care & Health | Hushku`,
+      `${breed.name} Breed Guide: Temperament & Care | Hushku`,
+      `${breed.name} Breed Guide | Hushku`,
+      `${breed.name} | Hushku`,
+    ];
+    title = variants.find((t) => t.length <= 60) ?? variants[variants.length - 1];
+    const health = content.health.slice(0, 2);
+    description = clamp(
+      `${content.lead}${health.length ? ` Known health risks include ${health.join(" and ")}.` : ""} Temperament, exercise, grooming and FAQs.`,
+      155
+    );
+  } else {
+    title = dogTitle(breed as BreedDoc);
+    description = dogDescription(breed as BreedDoc, content.health, clamp);
+  }
 
   return {
     title: { absolute: title },
@@ -229,6 +238,23 @@ export default async function BreedPage({ params }: { params: Promise<{ animal: 
               </p>
               <h1 className="text-[40px] leading-[1.08] font-semibold tracking-[-0.02em] text-balance text-label md:text-[56px] md:leading-[1.05]">{breed.name}</h1>
               <p className="max-w-[60ch] text-[19px] leading-[1.45] text-label-2 md:text-[21px]">{content.lead}</p>
+              {dog ? (() => {
+                const aka = DOG_ALIASES[dog.slug] ?? [];
+                const parents = parentNames(dog);
+                const facts = [
+                  aka.length ? { k: "Also called", v: aka.join(", ") } : null,
+                  parents.length === 2 && !/\bmix\b/i.test(dog.name) ? { k: "Cross", v: `${parents[0]} × ${parents[1]}` } : null,
+                  dog.weight ? { k: "Weight", v: dog.weight } : null,
+                  dog.lifeSpan ? { k: "Lifespan", v: dog.lifeSpan } : null,
+                ].filter((f): f is { k: string; v: string } => !!f);
+                return facts.length ? (
+                  <dl className="flex flex-wrap gap-x-6 gap-y-1 text-[15px] leading-[22px]">
+                    {facts.map((f) => (
+                      <div key={f.k} className="flex gap-1.5"><dt className="text-label-2">{f.k}:</dt><dd className="text-label">{f.v}</dd></div>
+                    ))}
+                  </dl>
+                ) : null;
+              })() : null}
               <p className="text-[13px] text-label-2">
                 Reviewed to our <Link href="/about/editorial" className="underline underline-offset-[3px] hover:text-label">editorial standards</Link> · Updated <time dateTime={BREED_CONTENT_UPDATED}>{UPDATED_LABEL}</time>
               </p>

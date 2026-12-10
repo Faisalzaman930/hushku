@@ -192,5 +192,5 @@ export const petInsurance: StatArticle = {
     { id: "gpi", name: "GlobalPETS: US pet insurance hits record levels in 2025", url: "https://globalpetindustry.com/news/us-pet-insurance-hits-record-levels-in-2025/" },
     { id: "avma", name: "AVMA: US pet insurance industry surpasses $4 billion in 2024", url: "https://www.avma.org/news/us-pet-insurance-industry-surpasses-4b-2024" },
   ],
-  related: ["pet-ownership-statistics", "animal-shelter-statistics"],
+  related: ["cat-insurance-statistics", "pet-insurance-statistics-by-state", "pet-insurance-statistics-canada", "pet-industry-statistics"],
 };

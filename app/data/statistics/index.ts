@@ -2,11 +2,18 @@ import type { StatArticle } from "./types";
 import { petOwnership } from "./pet-ownership";
 import { animalShelter } from "./animal-shelter";
 import { petInsurance } from "./pet-insurance";
+import { dogOwnership, catOwnership, petIndustry, byGeneration } from "./ownership-pages";
+import { dogAdoption, catAdoption, shelterEuthanasia } from "./shelter-pages";
+import { catInsurance, insuranceCanada, insuranceByState } from "./insurance-pages";
 
 export type { StatArticle, StatSection, StatSource } from "./types";
 
 /** Researched statistics pages. Every figure carries a source; add a page only with sources in hand. */
-export const STAT_ARTICLES: StatArticle[] = [petOwnership, animalShelter, petInsurance];
+export const STAT_ARTICLES: StatArticle[] = [
+  petOwnership, dogOwnership, catOwnership, byGeneration, petIndustry,
+  animalShelter, dogAdoption, catAdoption, shelterEuthanasia,
+  petInsurance, catInsurance, insuranceCanada, insuranceByState,
+];
 export const getStatArticle = (slug: string) => STAT_ARTICLES.find((a) => a.slug === slug);
 
 /** Words of body copy, for the editorial length check. */

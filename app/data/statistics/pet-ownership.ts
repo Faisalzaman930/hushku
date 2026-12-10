@@ -164,5 +164,5 @@ export const petOwnership: StatArticle = {
     { id: "pfi2", name: "Petfood Industry: US pet industry hits $158 billion in 2025", url: "https://www.petfoodindustry.com/pet-food-market/market-trends-and-reports/news/15825309/us-pet-industry-hits-158-billion-in-2025" },
     { id: "naphia", name: "North American Pet Health Insurance Association: 2026 State of the Industry Report highlights", url: "https://naphia.org/wp-content/uploads/2026/06/NAPHIA_SOI2026_Report_HIGHLIGHTS_26-06-24.pdf" },
   ],
-  related: ["animal-shelter-statistics", "pet-insurance-statistics"],
+  related: ["dog-ownership-statistics", "cat-ownership-statistics", "pet-ownership-by-generation", "pet-industry-statistics"],
 };

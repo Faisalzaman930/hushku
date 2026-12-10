@@ -148,5 +148,5 @@ export const animalShelter: StatArticle = {
     { id: "pfi", name: "Petfood Industry: US animal shelter intake drops 4% in first half of 2025", url: "https://www.petfoodindustry.com/pet-food-market/market-trends-and-reports/news/15752824/us-animal-shelter-intake-drops-4-in-first-half-of-2025" },
     { id: "maddies", name: "Maddie's Fund: Shelter Animals Count releases 2025 Mid-Year Report", url: "https://chewonthis.maddiesfund.org/2025/08/shelter-animals-count-releases-2025-mid-year-report/" },
   ],
-  related: ["pet-ownership-statistics", "pet-insurance-statistics"],
+  related: ["dog-adoption-statistics", "cat-adoption-statistics", "shelter-euthanasia-statistics", "pet-ownership-statistics"],
 };

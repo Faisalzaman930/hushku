@@ -135,7 +135,9 @@ Below, we compare photo apps against the core challenges of pet photography: mot
 
 Traveling with a 70-pound Labrador or a pair of cats is a completely different planning problem than the pet-friendly hotel landscape acknowledges. Below, we compare the major travel apps on how clearly they show what each hotel's pet policy actually is.`,
 
-  "best-pet-ecommerce-shopping-apps": `Chewy processed approximately $11.2 billion in revenue in fiscal year 2024. That market dominance has real consequences: local pet stores are closing at an accelerating rate, and the prescription diet delivery space — which requires vet authorization — remains surprisingly fragmented even with Chewy's scale.
+  "best-pet-ecommerce-shopping-apps": `The best Chewy alternatives are Amazon Subscribe & Save for like-for-like pricing on mainstream brands, Petco and PetSmart if you want same-day delivery or in-store pickup, Walmart for budget brands, and 1-800-PetMeds for prescription diets. Each one is compared below.
+
+Chewy processed approximately $11.2 billion in revenue in fiscal year 2024. That market dominance has real consequences: local pet stores are closing at an accelerating rate, and the prescription diet delivery space — which requires vet authorization — remains surprisingly fragmented even with Chewy's scale.
 
 We're not here to demonize convenient delivery. We're here to map the full landscape: where Chewy genuinely offers the best value, where competitors offer meaningful alternatives, and where the whole category still has holes that affect your ability to get the right food for your specific pet.`,
 
@@ -474,7 +476,7 @@ const faqsOverrides: Record<string, { q: string; a: string }[]> = {
   ],
   "best-pet-ecommerce-shopping-apps": [
     { q: "Is Chewy cheaper than buying pet food at a local pet store?", a: "Chewy's auto-ship pricing (typically 5-35% off) often undercuts local retail for mainstream brands. However, local stores frequently carry higher-quality independent brands that Chewy doesn't stock. For commodity brands (Purina, Hill's Science Diet, Royal Canin), Chewy's auto-ship pricing is generally hard to beat. For boutique or raw brands, local stores may be the only source." },
-    { q: "What's the best alternative to Chewy for pet food delivery?", a: "Amazon Subscribe & Save competes closely on pricing for mainstream brands and offers faster shipping in Prime markets. PetFlow focuses on auto-ship with competitive pricing. For prescription diets, 1-800-PetMeds has a strong vet authorization workflow. For locally-sourced or raw diets, breed-specific Facebook groups often know the best local suppliers in your area better than any national app." },
+    { q: "What's the best alternative to Chewy for pet food delivery?", a: "Amazon Subscribe & Save competes closely on pricing for mainstream brands and offers faster shipping in Prime markets. Petco and PetSmart offer repeat-delivery discounts plus same-day delivery and in-store pickup. Walmart is often cheapest for budget brands. For prescription diets, 1-800-PetMeds has a strong vet authorization workflow. For locally-sourced or raw diets, breed-specific Facebook groups often know the best local suppliers in your area better than any national app." },
     { q: "Can I get prescription pet food delivered without visiting the vet?", a: "Yes, with an existing prescription. Chewy Pharmacy, 1-800-PetMeds, and Vetsource allow you to upload an existing prescription or have the platform contact your vet for authorization. For a new diagnosis or initial prescription, your vet must prescribe first. Auto-refills of ongoing prescription diets typically require an annual vet renewal, which most platforms facilitate through their authorization workflows." },
   ],
   "best-dog-park-finder-apps": [
@@ -563,8 +565,12 @@ const realCompetitorsOverride: Record<string, { name: string; description: strin
     { name: "Airbnb (Pet Filter)", description: "Large inventory of pet-friendly vacation rentals. The pet filter surfaces hosts who explicitly allow pets. Policy details (number of pets, breeds, fees) vary per listing and should be confirmed in messages with the host before booking." }
   ],
   "best-pet-ecommerce-shopping-apps": [
-    { name: "Chewy", description: "The dominant pet e-commerce platform with consistently strong customer service, fast shipping, and a comprehensive product catalog. Auto-ship pricing is genuinely competitive. Prescription diet workflow is solid. The de facto standard for mainstream pet food delivery." },
-    { name: "Petco App", description: "National chain app with in-store pickup, online ordering, and a vet services booking feature. Useful for combining delivery and in-store needs. Product selection and pricing are generally less competitive than Chewy's online-only model." }
+    { name: "Amazon Subscribe & Save", description: "The closest like-for-like Chewy alternative for mainstream food and litter. Subscriptions take a small discount that grows when several items ship together, and Prime members get fast delivery in most US metros. Prices on individual listings move often, and third-party sellers mean you should check who actually ships the food. No pet pharmacy for prescription diets." },
+    { name: "Petco (Repeat Delivery)", description: "The best alternative if you also want a physical store. Repeat Delivery discounts recurring orders, and the app handles same-day delivery, curbside and in-store pickup from local stores, plus grooming and vet appointment booking at locations that offer them. Online selection is narrower than Chewy's for niche and boutique brands." },
+    { name: "PetSmart (Autoship)", description: "Similar store-plus-delivery model to Petco. Autoship discounts repeat orders, and same-day delivery or buy-online-pick-up-in-store is available at many locations, which helps when you run out of food unexpectedly. Grooming, training and PetsHotel bookings live in the same app." },
+    { name: "Walmart (Walmart+)", description: "Often the cheapest place for budget and mid-range brands, with free delivery for Walmart+ members and next-day or same-day delivery in many areas. A practical option if you already shop there; premium, raw and prescription diets are limited." },
+    { name: "1-800-PetMeds", description: "The specialist alternative for prescription diets and medications. It contacts your vet to authorize prescriptions and can set up recurring refills, which is where general retailers are weakest. Not the place for toys and everyday supplies." },
+    { name: "Chewy (the benchmark)", description: "For comparison: the dominant US pet e-commerce platform, with strong customer service, fast shipping, a broad catalog, competitive Autoship pricing and an in-house pharmacy for prescription diets. If price and convenience are all you need, it remains hard to beat; the alternatives above win on in-store pickup, same-day delivery, budget pricing or prescription handling." },
   ],
   "best-dog-park-finder-apps": [
     { name: "Sniffspot", description: "Private yard rental platform for off-leash play. Ideal for reactive dogs or owners who want a controlled, private environment. Per-visit cost ($10-30/hour) adds up. Availability depends on local host density." },
@@ -826,10 +832,10 @@ const seoOverrides: Record<string, { title: string; seoTitle: string; seoDescrip
     seoDescription: "'Pet-friendly' is the most abused hotel marketing term. We compare travel apps on how current their pet policies are, fee transparency and weight-limit filters for large dogs."
   },
   "best-pet-ecommerce-shopping-apps": {
-    title: "Best Pet Food Delivery Apps of 2026: Chewy Alternatives and Prescription Diet Handling",
-    seoTitle: "Best Pet Food Delivery Apps 2026: Chewy Alternatives",
-    shortTitle: "Local E-commerce",
-    seoDescription: "Chewy dominates, but it isn't always the best option. We evaluated prescription diet workflows, auto-ship flexibility, and local store alternatives in the pet ecommerce market."
+    title: "Chewy Alternatives: The Best Pet Food Delivery Apps of 2026",
+    seoTitle: "5 Best Chewy Alternatives (2026): Pet Food Delivery Compared",
+    shortTitle: "Chewy Alternatives",
+    seoDescription: "Alternatives to Chewy compared: Amazon Subscribe & Save, Petco, PetSmart, Walmart and 1-800-PetMeds on auto-ship, same-day delivery and Rx diets."
   },
   "best-dog-park-finder-apps": {
     title: "Best Dog Park Finder Apps of 2026: Real-Time Crowd Data and Safety Reporting",

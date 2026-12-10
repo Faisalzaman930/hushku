@@ -339,9 +339,9 @@ export const TOOLS: ToolDoc[] = [
   {
     slug: "best-dog-quiz",
     name: "Dog breed quiz",
-    title: "What Dog Breed Is Right for Me? Dog Breed Quiz",
-    h1: "What dog breed is right for me?",
-    description: "Answer 7 questions about your home, time and lifestyle and get matched with dog breeds that fit. Free dog breed selector quiz with links to full breed guides.",
+    title: "Dog Breed Quiz: Find Your Perfect Dog Match (Free)",
+    h1: "Dog breed quiz: find your perfect dog match",
+    description: "Which dog breed is right for you? Answer 7 quick questions about your home, time and lifestyle and get your best dog breed matches, with full breed guides. Free.",
     answer: "The right breed is one whose energy, size, grooming and training needs fit your everyday life. Answer seven questions about your home, time, activity level and experience to see which breeds match.",
     category: "Breeds",
     emoji: "🐕",

@@ -119,6 +119,7 @@ export default function BreedStatisticsPage() {
             <h2 className={h2}>Method and limits</h2>
             <p className={body}>Figures are computed from Hushku&apos;s breed database of {TOTALS.breeds} dog breed profiles. Each profile records a typical lifespan range, typical adult weight and 1 to 5 ratings for temperament and care. Lifespan averages use the midpoint of each breed&apos;s range, and every breed counts once regardless of how popular it is.</p>
             <p className={body}>These are breed-level typical values, not a mortality study of individual dogs. Ranges for mixes are wider because puppies can take after either parent. Ratings describe the breed in general; individual dogs vary.</p>
+            <p className={body}>More data: <Link href="/statistics" className="font-medium text-label underline underline-offset-[3px]">pet ownership, shelter and insurance statistics</Link>.</p>
             <p className={body}><strong className="font-semibold text-label">To cite:</strong> Hushku, &ldquo;Dog breed statistics&rdquo;, {UPDATED}, {URL}</p>
           </div>
         </div>

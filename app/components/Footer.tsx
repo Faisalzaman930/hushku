@@ -47,6 +47,7 @@ const COLUMNS: { title: string; links: { name: string; href: string }[] }[] = [
       { name: "Volunteer", href: "/about#volunteer" },
       { name: "Breeds", href: "/breeds" },
       { name: "Resources", href: "/resources" },
+      { name: "Statistics", href: "/statistics" },
       { name: "Templates", href: "/templates" },
       { name: "Compare apps", href: "/compare" },
       { name: "Editorial standards", href: "/about/editorial" },

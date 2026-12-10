@@ -1,0 +1,196 @@
+import type { StatArticle } from "./types";
+
+export const petInsurance: StatArticle = {
+  slug: "pet-insurance-statistics",
+  title: "Pet insurance statistics",
+  seoTitle: "Pet Insurance Statistics 2026: Cost, Coverage Rates & Claims",
+  description: "Only 4.27% of US pets are insured. Average premiums ($836 a year for dogs, $435 for cats), insured pet counts, top states and the largest claims, with sources.",
+  answer: "About 6.98 million US pets were insured at the end of 2025, just 4.27% of the country's dogs and cats. The average accident and illness policy cost $836 a year for a dog and $435 for a cat.",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+  dataYear: "2025 data, published June 2026",
+  keyStats: [
+    "7.6 million pets are insured across the US and Canada, about 6.98 million of them in the US.",
+    "Only 4.27% of US dogs and cats are insured: 5.99% of dogs and 2.29% of cats.",
+    "US pet insurance premiums reached about $5.7 billion in 2025, up 19.7% in a year.",
+    "The average accident and illness premium is $836 a year for dogs and $435 a year for cats.",
+    "Accident-only cover averages $190 a year for dogs and $112 for cats.",
+    "Dogs are 74.9% of insured US pets, but insured cats are growing more than twice as fast.",
+    "California accounts for 18.1% of all insured US pets.",
+    "The largest single dog claim paid in 2025 was $66,600; the largest cat claim was $51,600.",
+  ],
+  sections: [
+    {
+      id: "how-many",
+      h: "How many pets are insured?",
+      p: [
+        "At the end of 2025, 7.6 million pets were insured across North America, according to the North American Pet Health Insurance Association (NAPHIA), whose annual report is the industry's benchmark [naphia]. The United States accounts for about 6.98 million of them, 9% more than a year earlier [ib].",
+        "For scale, 6.4 million US pets were insured at the end of 2024 and 5.7 million at the end of 2023 [avma]. Over five years the number of insured US pets has grown by about 76% [naphia].",
+        "Growth is slowing, though. The number of insured US pets rose 22.1% in 2022, 17.2% in 2023, 12.7% in 2024 and 9.0% in 2025 [naphia]. The market is still expanding every year, but each year by less than the one before.",
+      ],
+      table: {
+        caption: "Growth in insured US pets, year over year",
+        head: ["Year", "All pets", "Dogs", "Cats"],
+        rows: [
+          ["2022", "+22.1%", "+19.7%", "+32.9%"],
+          ["2023", "+17.2%", "+14.9%", "+26.3%"],
+          ["2024", "+12.7%", "+9.8%", "+23.5%"],
+          ["2025", "+9.0%", "+6.8%", "+16.3%"],
+        ],
+      },
+    },
+    {
+      id: "penetration",
+      h: "What percentage of pets have insurance?",
+      p: [
+        "Very few. Only 4.27% of US dogs and cats are insured. The rate is 5.99% for dogs and 2.29% for cats [naphia]. Those percentages are measured against a pet population of 163.6 million: 87.3 million dogs and 76.3 million cats [naphia].",
+        "Turned around, more than 95% of American pets have no cover. By our arithmetic that is roughly 157 million uninsured dogs and cats. NAPHIA calls this the protection gap [cnw].",
+        "Canada is in a similar position at 3.72% overall, with 5.64% of dogs and 1.91% of cats insured [naphia]. Canada has more than 643,000 insured pets, including about 473,600 dogs and nearly 170,000 cats [ib].",
+      ],
+    },
+    {
+      id: "cost",
+      h: "How much does pet insurance cost?",
+      p: [
+        "The price depends mostly on the type of policy. NAPHIA reports average annual premiums for three kinds: accident-only cover, accident and illness cover, and accident and illness cover with wellness benefits built in [naphia].",
+        "Accident and illness is the standard product. In 2025 it averaged $836 a year for a dog and $435 a year for a cat [naphia]. That is about $70 a month for a dog and about $36 for a cat; NAPHIA reports annual figures and the monthly ones are simple division.",
+        "Dogs cost roughly twice as much to insure as cats in every product type. The usual explanation is that veterinary bills for dogs run higher.",
+        "These are averages across all ages, breeds and locations. A young mixed-breed dog in a low-cost area will pay much less than the average, and an older large-breed dog in a big city much more.",
+      ],
+      table: {
+        caption: "Average annual pet insurance premiums, United States, 2025",
+        head: ["Policy type", "Dogs (per year)", "Dogs (per month)", "Cats (per year)", "Cats (per month)"],
+        rows: [
+          ["Accident only", "$190", "about $16", "$112", "about $9"],
+          ["Accident and illness", "$836", "about $70", "$435", "about $36"],
+          ["Accident and illness with wellness", "$1,414", "about $118", "$859", "about $72"],
+        ],
+      },
+    },
+    {
+      id: "rising",
+      h: "Are pet insurance premiums going up?",
+      p: [
+        "Yes, and steadily. The average accident and illness premium for dogs was $749 in 2024 and $836 in 2025. For cats it went from $386 to $435 [naphia2025] [naphia]. By our calculation that is an increase of about 12% for dogs and about 13% for cats in a single year.",
+        "The rise is not a one-off. Since 2021 the average accident and illness premium has gone up about 48% for dogs and 41% for cats [ib].",
+        "You can see the same thing in the industry totals. US premium volume grew 19.7% in 2025 while the number of insured pets grew 9% [dvm]. When money coming in grows about twice as fast as the number of policies, the difference is higher prices per pet. NAPHIA says as much: premium has outpaced pet numbers because average premiums have risen every year [gpi].",
+        "Policies with built-in wellness cover rose fastest for cats, up 31.9% to $859 a year, compared with a 7% rise to $1,414 for dogs [gpi].",
+      ],
+    },
+    {
+      id: "market",
+      h: "How big is the pet insurance market?",
+      p: [
+        "North American pet insurance premiums totalled about $6.2 billion in 2025, up 19.4% on the year before [naphia]. The US share was about $5.7 billion, up 19.7% [dvm]. Canada's was C$660.5 million, up 13.1%, its slowest growth since the pandemic began [naphia].",
+        "The market has more than doubled in four years. Over five years, US premium growth has averaged 21.7% a year and Canadian growth 20.5% [naphia].",
+        "Dogs dominate the money even more than they dominate the policy count. Dog policies bring in 84.5% of US premium and cat policies 15.5% [naphia]. Cat premium is growing faster, though: it rose 33.1% in 2025 to a record $880 million [gpi].",
+      ],
+      table: {
+        caption: "North American pet insurance premium (in-force gross written premium, US dollars)",
+        head: ["Year", "Premium"],
+        rows: [
+          ["2021", "$2.84 billion"],
+          ["2022", "$3.51 billion"],
+          ["2023", "$4.26 billion"],
+          ["2024", "$5.15 billion"],
+          ["2025", "$6.15 billion"],
+        ],
+      },
+    },
+    {
+      id: "dogs-vs-cats",
+      h: "Dogs versus cats",
+      p: [
+        "Three out of four insured US pets are dogs: 74.9% in 2025, down from 76.5% in 2024. Cats make up 25.1%, up from 23.5% [naphia]. By our arithmetic that is about 5.2 million insured dogs and about 1.75 million insured cats.",
+        "The balance is shifting toward cats every year. Insured cats grew 16.3% in 2025 against 6.8% for dogs, and cats have grown faster in each of the past four years [naphia].",
+        "That fits the wider picture of pet ownership, where cat-owning households have been growing faster than dog-owning ones and younger adults are driving the increase. Cats are also cheaper to insure, which makes the monthly cost an easier decision.",
+        "Even so, a cat is still much less likely to be insured than a dog: 2.29% of cats against 5.99% of dogs [naphia].",
+      ],
+    },
+    {
+      id: "states",
+      h: "Which states have the most insured pets?",
+      p: [
+        "Pet insurance is concentrated in a handful of large, high-cost states. California alone has 18.1% of insured US pets and generates 19.9% of premium [naphia]. The top five states together hold about 42.5% of all insured pets; that total is our sum of NAPHIA's state shares.",
+        "In California, New York, Florida and New Jersey, the share of premium is higher than the share of pets, which means the average policy there costs more than the national average. Texas is the exception among the top five, with 6.1% of pets but 5.6% of premium.",
+        "In Canada the concentration is stronger still. Ontario has 36.2% of insured pets, British Columbia 23.1% and Alberta 18.7% [naphia].",
+      ],
+      table: {
+        caption: "Top US states for pet insurance, 2025",
+        head: ["State", "Share of insured pets", "Share of premium"],
+        rows: [
+          ["California", "18.1%", "19.9%"],
+          ["New York", "7.4%", "8.1%"],
+          ["Florida", "6.2%", "6.5%"],
+          ["Texas", "6.1%", "5.6%"],
+          ["New Jersey", "4.7%", "5.1%"],
+        ],
+      },
+    },
+    {
+      id: "claims",
+      h: "What do pet insurance claims cover?",
+      p: [
+        "Everyday problems, mostly. NAPHIA lists the most common conditions behind claims in 2025. For dogs they were gastrointestinal problems, ear infections, skin conditions, anxiety and other behavioural or neurological issues, and allergies. For cats they were gastrointestinal problems, dental disease, urinary tract infections, anxiety and other behavioural or neurological issues, and respiratory illness [naphia].",
+        "The pattern is worth noticing: the bulk of claims are for common, recurring ailments, not rare disasters. NAPHIA makes the same point, describing growth in cover as driven by everyday ailments [cnw].",
+        "The large claims are what people buy insurance for, though. The biggest single dog claim paid in North America in 2025 was $66,600, for a Bernese Mountain Dog with a chronic undiagnosed illness. The biggest cat claim was $51,600, for an American Shorthair with cancer [naphia].",
+        "Mixed-breed dogs appear three times in the ten largest dog claims, with payouts of $60,100, $56,700 and $46,700 [naphia]. A mixed-breed dog is not protected from expensive illness.",
+      ],
+      table: {
+        caption: "Five largest dog claims and five largest cat claims paid, North America, 2025",
+        head: ["Animal", "Condition", "Claim paid"],
+        rows: [
+          ["Bernese Mountain Dog", "Chronic undiagnosed illness", "$66,600"],
+          ["Small mixed-breed dog", "Liver disease, undiagnosed", "$60,100"],
+          ["Toy Poodle mix", "Bite wounds", "$59,700"],
+          ["Medium mixed-breed dog", "Acute kidney failure", "$56,700"],
+          ["Old English Sheepdog", "Anaemia", "$54,700"],
+          ["American Shorthair cat", "Cancer", "$51,600"],
+          ["Domestic medium-hair cat", "Corneal ulcer", "$50,000"],
+          ["Mixed medium-hair cat", "Liver disease", "$45,900"],
+          ["Domestic medium-hair cat", "Trauma", "$37,400"],
+          ["American Longhair cat", "Urinary system", "$36,600"],
+        ],
+      },
+    },
+    {
+      id: "worth-it",
+      h: "What the numbers mean if you are deciding",
+      p: [
+        "Statistics cannot tell you whether to buy a policy, and this is not financial advice. They can frame the decision.",
+      ],
+      list: [
+        "Most owners go without. More than 95% of US pets are uninsured, so paying vet bills from savings is the norm.",
+        "The typical cost is known. About $70 a month for a dog or $36 for a cat buys an average accident and illness policy.",
+        "Prices rise each year. Average premiums went up about 12% in 2025 and have risen by more than 40% since 2021, so budget for increases as your pet ages.",
+        "Claims are mostly routine. Stomach upsets, ear infections and skin problems drive the volume, so check how a policy's deductible applies to small bills.",
+        "The worst cases are very large. The ten largest dog and cat claims of 2025 ran from about $24,500 to more than $66,000.",
+        "Accident-only cover is much cheaper, at $190 a year for dogs and $112 for cats, but it does not cover illness, which is where most claims arise.",
+      ],
+    },
+  ],
+  method: [
+    "Figures are from the North American Pet Health Insurance Association's 2026 State of the Industry Report (published June 2026, covering 2025), read from NAPHIA's public highlights document, with some figures taken from trade press coverage of the full report. NAPHIA says its data represents the large majority of pet health insurance written in the US and Canada.",
+    "Premium totals are in-force gross written premium. Average premiums are averages across all insured pets of that species and product type, so they are not a quote for any individual animal.",
+    "Monthly premiums, the count of uninsured pets, the split of insured pets into dogs and cats, year-over-year premium increases and the combined share of the top five states are our own calculations from NAPHIA's published figures.",
+    "Penetration rates depend on the pet population used as the base. NAPHIA uses 163.6 million US dogs and cats. Other sources estimate the population differently and would give slightly different rates.",
+  ],
+  faqs: [
+    { q: "What percentage of pets are insured in the US?", a: "4.27% of US dogs and cats were insured at the end of 2025, according to NAPHIA. The rate is 5.99% for dogs and 2.29% for cats." },
+    { q: "How much is pet insurance per month?", a: "The average accident and illness policy in 2025 cost about $70 a month for a dog ($836 a year) and about $36 a month for a cat ($435 a year). Accident-only cover averages about $16 a month for dogs and $9 for cats." },
+    { q: "How many pets are insured in the US?", a: "About 6.98 million at the end of 2025, up 9% from 6.4 million a year earlier. Including Canada the figure is 7.6 million." },
+    { q: "Is pet insurance getting more expensive?", a: "Yes. The average accident and illness premium rose about 12% for dogs and 13% for cats between 2024 and 2025, and is up about 48% for dogs and 41% for cats since 2021." },
+    { q: "Which state has the most insured pets?", a: "California, with 18.1% of all insured US pets, followed by New York (7.4%), Florida (6.2%), Texas (6.1%) and New Jersey (4.7%)." },
+    { q: "What are the most common pet insurance claims?", a: "For dogs: gastrointestinal problems, ear infections, skin conditions, anxiety or behavioural issues, and allergies. For cats: gastrointestinal problems, dental disease, urinary tract infections, anxiety or behavioural issues, and respiratory illness." },
+  ],
+  sources: [
+    { id: "naphia", name: "North American Pet Health Insurance Association: 2026 State of the Industry Report highlights (June 2026)", url: "https://naphia.org/wp-content/uploads/2026/06/NAPHIA_SOI2026_Report_HIGHLIGHTS_26-06-24.pdf" },
+    { id: "naphia2025", name: "NAPHIA: State of the Industry Report highlights 2025 (2024 premiums)", url: "https://naphia.org/news/naphia-news/soi-report-2025/" },
+    { id: "cnw", name: "NAPHIA press release: North American pet insurance adoption continues to grow (June 24, 2026)", url: "https://www.newswire.ca/news-releases/north-american-pet-insurance-adoption-continues-to-grow-as-7-6-million-pet-parents-seek-peace-of-mind-870925508.html" },
+    { id: "dvm", name: "dvm360: US pet insurance enrollment increased 9% in 2025", url: "https://www.dvm360.com/view/us-pet-insurance-enrollment-increased-9-in-2025-but-more-than-95-of-cats-and-dogs-remain-uninsured" },
+    { id: "ib", name: "Insurance Business: Canada's pet insurance gap widens as US premiums jump almost 20%", url: "https://www.insurancebusinessmag.com/ca/news/breaking-news/canadas-pet-insurance-gap-widens-as-us-premiums-jump-almost-20-596666.aspx" },
+    { id: "gpi", name: "GlobalPETS: US pet insurance hits record levels in 2025", url: "https://globalpetindustry.com/news/us-pet-insurance-hits-record-levels-in-2025/" },
+    { id: "avma", name: "AVMA: US pet insurance industry surpasses $4 billion in 2024", url: "https://www.avma.org/news/us-pet-insurance-industry-surpasses-4b-2024" },
+  ],
+  related: ["pet-ownership-statistics", "animal-shelter-statistics"],
+};

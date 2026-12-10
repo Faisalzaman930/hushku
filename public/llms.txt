@@ -1,0 +1,112 @@
+# Hushku
+
+> Hushku is a free app for dog and cat owners: playdates, adoption and fostering, lost and found alerts, and shared daily care. This site also publishes free breed guides, calculators, templates and pet care guides.
+
+## Breed guides
+- [Dog breeds](https://hushku.app/breeds/dogs): guides to 391 dog breeds and mixes with size, lifespan, temperament, health and 1–5 ratings
+- [Cat breeds](https://hushku.app/breeds/cats): guides to cat breeds
+- [Breed comparisons](https://hushku.app/breeds/compare): side-by-side comparisons of similar breeds
+- [Best dogs for apartments](https://hushku.app/breeds/lists/best-dogs-for-apartments): Dog breeds that suit apartment life, chosen by ratings for apartment living, barking and exercise needs. Each links to a full breed guide.
+- [Best dogs for first-time owners](https://hushku.app/breeds/lists/best-dogs-for-first-time-owners): Beginner-friendly dog breeds, chosen by ratings for first-time owners and ease of training. Each links to a full breed guide.
+- [Dogs that don't shed (much)](https://hushku.app/breeds/lists/dogs-that-dont-shed): Low-shedding dog breeds, chosen by shedding rating. Includes grooming notes, because low shedding rarely means low maintenance.
+- [Small dogs that don't shed](https://hushku.app/breeds/lists/small-dogs-that-dont-shed): Small dog breeds with low shedding ratings, with weight, lifespan and grooming notes. Each links to a full breed guide.
+- [Best family dogs](https://hushku.app/breeds/lists/best-family-dogs): Family-friendly dog breeds, chosen by ratings for children, affection and friendliness with other dogs. Each links to a full breed guide.
+- [Calm dog breeds](https://hushku.app/breeds/lists/calm-dog-breeds): Low-energy, easy-going dog breeds, chosen by ratings for energy, intensity and exercise needs. Each links to a full breed guide.
+- [Dogs that can be left alone](https://hushku.app/breeds/lists/dogs-that-can-be-left-alone): Dog breeds that cope best with time alone, chosen by rating. For owners who work away from home. Each links to a full breed guide.
+- [Longest-living dog breeds](https://hushku.app/breeds/lists/longest-living-dog-breeds): The dog breeds with the longest typical lifespans, ranked, with weight and common health issues. Each links to a full breed guide.
+- [Easiest dogs to train](https://hushku.app/breeds/lists/easiest-dogs-to-train): The most trainable dog breeds, chosen by ratings for ease of training and intelligence. Each links to a full breed guide.
+- [Quiet dog breeds](https://hushku.app/breeds/lists/quiet-dog-breeds): Dog breeds that bark the least, chosen by barking rating. Useful for flats and shared walls. Each links to a full breed guide.
+- [Best dogs for runners and active owners](https://hushku.app/breeds/lists/best-dogs-for-runners): High-energy dog breeds for running, hiking and active homes, chosen by ratings for energy and exercise needs.
+- [Best dogs for hot weather](https://hushku.app/breeds/lists/best-dogs-for-hot-weather): Dog breeds that cope best with heat, chosen by heat-tolerance rating. Each links to a full breed guide.
+- [Labrador mixes](https://hushku.app/breeds/mixes/labrador-mixes): 25 Labrador crosses with size and lifespan
+- [Poodle mixes](https://hushku.app/breeds/mixes/poodle-mixes): 29 Poodle crosses with size and lifespan
+- [Chihuahua mixes](https://hushku.app/breeds/mixes/chihuahua-mixes): 14 Chihuahua crosses with size and lifespan
+- [Husky mixes](https://hushku.app/breeds/mixes/husky-mixes): 12 Husky crosses with size and lifespan
+- [German Shepherd mixes](https://hushku.app/breeds/mixes/german-shepherd-mixes): 11 German Shepherd crosses with size and lifespan
+- [Australian Shepherd mixes](https://hushku.app/breeds/mixes/australian-shepherd-mixes): 9 Australian Shepherd crosses with size and lifespan
+- [Corgi mixes](https://hushku.app/breeds/mixes/corgi-mixes): 8 Corgi crosses with size and lifespan
+- [Golden Retriever mixes](https://hushku.app/breeds/mixes/golden-retriever-mixes): 10 Golden Retriever crosses with size and lifespan
+- [Beagle mixes](https://hushku.app/breeds/mixes/beagle-mixes): 9 Beagle crosses with size and lifespan
+- [Cavalier King Charles Spaniel mixes](https://hushku.app/breeds/mixes/cavalier-king-charles-spaniel-mixes): 8 Cavalier King Charles Spaniel crosses with size and lifespan
+- [Dachshund mixes](https://hushku.app/breeds/mixes/dachshund-mixes): 8 Dachshund crosses with size and lifespan
+- [Boston Terrier mixes](https://hushku.app/breeds/mixes/boston-terrier-mixes): 7 Boston Terrier crosses with size and lifespan
+- [Boxer mixes](https://hushku.app/breeds/mixes/boxer-mixes): 7 Boxer crosses with size and lifespan
+- [Pit Bull mixes](https://hushku.app/breeds/mixes/pit-bull-mixes): 6 Pit Bull crosses with size and lifespan
+- [Pomeranian mixes](https://hushku.app/breeds/mixes/pomeranian-mixes): 6 Pomeranian crosses with size and lifespan
+- [Pug mixes](https://hushku.app/breeds/mixes/pug-mixes): 6 Pug crosses with size and lifespan
+- [Bulldog mixes](https://hushku.app/breeds/mixes/bulldog-mixes): 5 Bulldog crosses with size and lifespan
+- [Shih Tzu mixes](https://hushku.app/breeds/mixes/shih-tzu-mixes): 6 Shih Tzu crosses with size and lifespan
+- [Akita mixes](https://hushku.app/breeds/mixes/akita-mixes): 4 Akita crosses with size and lifespan
+- [Chow Chow mixes](https://hushku.app/breeds/mixes/chow-chow-mixes): 4 Chow Chow crosses with size and lifespan
+- [Cocker Spaniel mixes](https://hushku.app/breeds/mixes/cocker-spaniel-mixes): 5 Cocker Spaniel crosses with size and lifespan
+- [Rottweiler mixes](https://hushku.app/breeds/mixes/rottweiler-mixes): 4 Rottweiler crosses with size and lifespan
+- [Jack Russell mixes](https://hushku.app/breeds/mixes/jack-russell-mixes): 4 Jack Russell crosses with size and lifespan
+- [Yorkie mixes](https://hushku.app/breeds/mixes/yorkie-mixes): 5 Yorkie crosses with size and lifespan
+
+## Free tools
+- [Calorie calculator](https://hushku.app/tools/calorie-calculator): How many calories does your dog or cat need a day? Enter weight and life stage to get daily kcal using the vet RER formula and AAHA life stage factors.
+- [Feeding calculator](https://hushku.app/tools/feeding-calculator): Get daily cups or grams for your dog or cat from their weight, life stage and the calories in your food, plus the amount per meal. Free feeding calculator.
+- [Water intake calculator](https://hushku.app/tools/water-calculator): A healthy dog usually drinks around 50 ml of water per kg of body weight a day. Calculate your dog's or cat's daily water needs, and when drinking too much is a concern.
+- [Exercise calculator](https://hushku.app/tools/exercise-calculator): Find your dog's daily exercise needs by breed type, age and health, from 20 minutes for flat-faced breeds to two hours or more for working dogs. Free calculator.
+- [Puppy weight calculator](https://hushku.app/tools/puppy-weight): Estimate your puppy's adult weight from its age and current weight. Free puppy growth calculator for toy to giant breeds, with a growth chart.
+- [Pet age calculator](https://hushku.app/tools/age-calculator): Convert your dog's or cat's age to human years using the AAHA chart. Accounts for dog size, works for puppies and kittens, and shows the life stage.
+- [Body condition score](https://hushku.app/tools/pet-bmi): Pets don't have a BMI: vets use a 9-point body condition score. Answer three questions about ribs, waist and belly to find your dog's or cat's score.
+- [Vaccine due date calculator](https://hushku.app/tools/vaccine-tracker): Enter your puppy or kitten's birth date to see when each vaccine and booster is due, based on AAHA and AAFP guidelines. Free, with a printable plan.
+- [Toxic food checker](https://hushku.app/tools/toxic-food): Check over 50 common foods: which are safe, which need care and which are toxic to dogs and cats, from chocolate and grapes to cheese and peanut butter.
+- [Symptom checker](https://hushku.app/tools/symptom-checker): Check your dog's or cat's symptoms and see how urgent they might be: emergency now, vet soon, or monitor at home. A free triage guide, not a diagnosis.
+- [Pet first aid quiz](https://hushku.app/tools/first-aid-quiz): Six quick questions on pet emergencies: choking, bleeding, burns, heatstroke and more. See the right answer and why after each one. Free quiz.
+- [Pet health quiz](https://hushku.app/tools/pet-health-quiz): Rate your pet's daily routine across diet, exercise, enrichment and vet care in a few questions, and get practical tips to improve it. Free quiz.
+- [Pet owner quiz](https://hushku.app/tools/pet-owner-quiz): Six honest questions about vet visits, exercise, training and daily care. Find out what kind of pet owner you are and what to work on. Free quiz.
+- [Dog breed quiz](https://hushku.app/tools/best-dog-quiz): Which dog breed is right for you? Answer 7 quick questions about your home, time and lifestyle and get your best dog breed matches, with full breed guides. Free.
+- [Cat breed quiz](https://hushku.app/tools/best-cat-quiz): Answer 7 questions about your home and lifestyle to find cat breeds that suit you, from calm lap cats to playful talkers. Free cat breed selector quiz.
+- [Breed comparison](https://hushku.app/tools/breed-compare): Compare any two dog or cat breeds on size, lifespan, energy, trainability, grooming and health. Free breed comparison tool with hundreds of breeds.
+- [Pregnancy calculator](https://hushku.app/tools/whelping-calculator): Enter the mating date to get your dog's or cat's due date and a pregnancy timeline: scans, X-ray, whelping box and temperature checks. Free whelping calculator.
+- [Heat cycle calculator](https://hushku.app/tools/heat-cycle-calculator): Enter the first day of her last heat to see each phase, her likely fertile days and when her next three heats are due. Free dog heat cycle calculator.
+- [Pet insurance cost](https://hushku.app/tools/insurance-cost): The average US accident and illness policy costs about $62 a month for a dog and $32 for a cat. See what changes your price and estimate yours. Free calculator.
+- [Pet sitter cost](https://hushku.app/tools/pet-sitter-cost): Average US rates: about $22 per drop-in visit, $55 a day for house sitting and $49 a day for boarding. Estimate the cost of your trip by service, nights and pets.
+- [Pet sitting apps](https://hushku.app/tools/sitting-comparison): Compare Rover, Wag!, TrustedHousesitters and Meowtel: what each is best for, how you pay, and what to check before you book a sitter. Free comparison.
+- [Travel packing list](https://hushku.app/tools/packing-checklist): Build a packing list for travelling with your dog or cat by car, plane or for a stay away: food, medication, documents, gear and safety. Free printable checklist.
+- [Pet name generator](https://hushku.app/tools/name-generator): Find a name for your new dog, cat or other pet. Filter ideas by species, style and personality, and save the ones you like. Free pet name generator.
+- [Pet birthday countdown](https://hushku.app/tools/birthday-countdown): Enter your pet's birthday or gotcha day to see a live countdown and how old they'll be. Free pet birthday countdown.
+- [Pet photo tips](https://hushku.app/tools/photo-tips): Get photo tips matched to your light, your pet and your camera or phone. Simple ways to take sharp, well-lit photos of dogs and cats. Free guide.
+- [Chocolate toxicity calculator](https://hushku.app/tools/chocolate-toxicity-calculator): Enter your dog's weight, the type of chocolate and how much they ate to see the dose in mg/kg and whether to call a vet now. Based on Merck Veterinary Manual figures.
+- [Xylitol toxicity calculator](https://hushku.app/tools/xylitol-toxicity-calculator): Work out how much xylitol your dog ate from gum, mints or a label, and whether it reaches the level that causes low blood sugar or liver damage. Free calculator.
+- [Onion and garlic toxicity](https://hushku.app/tools/onion-garlic-toxicity-calculator): Check how much onion, garlic, chives or onion powder your dog or cat ate against the levels linked to anaemia, and what to do next. Free calculator.
+- [Dog ate grapes](https://hushku.app/tools/dog-ate-grapes): Grapes and raisins can cause sudden kidney failure in dogs, and there's no known safe amount. Get the right next steps for when your dog ate them and how they are now.
+- [Weight loss calculator](https://hushku.app/tools/weight-loss-calculator): Get a daily calorie target for your dog's or cat's weight loss, how much to feed, and how many weeks it should take at a safe pace. Based on AAHA guidelines.
+- [Food switch schedule](https://hushku.app/tools/food-transition-calculator): Get a day-by-day plan for switching your dog or cat to a new food, with exact amounts of old and new food each day. Choose 7, 10 or 14 days.
+- [Raw food calculator](https://hushku.app/tools/raw-food-calculator): How much raw food to feed your dog or puppy a day, split into muscle meat, bone, liver and other organ. With the safety caveats vets want you to know.
+- [Cost of owning a pet](https://hushku.app/tools/cost-of-owning-a-pet): Add up the yearly and first-year cost of a dog or cat, by life stage: food, vet care, flea prevention, insurance, grooming and more. Based on Rover's 2026 US survey.
+- [Hot pavement checker](https://hushku.app/tools/hot-pavement-checker): Estimate how hot the pavement is from the air temperature and sun, whether it can burn your dog's paws, and the heatstroke risk on a walk. Free checker.
+- [Kitten age calculator](https://hushku.app/tools/kitten-age-calculator): Estimate a kitten's age in weeks from its weight, eyes, movement and eating. Useful for found and rescued kittens. Based on Alley Cat Allies' age guide.
+- [Crate, collar and harness size](https://hushku.app/tools/crate-collar-harness-size): Measure your dog once to find the right crate size, collar length and harness size. Free calculator with how-to-measure instructions, in inches or cm.
+
+## App comparisons
+- [Best Dog Walking Apps of 2026: Rover, Wag and Alternatives Compared](https://hushku.app/resources/best-dog-walking-apps): Rover and Wag compared on walker vetting, walk tracking, pricing and what happens when a walk is cancelled, plus what to check before you book.
+- [The Best Pet Social Media Apps in 2026 (That Actually Show Your Content)](https://hushku.app/resources/best-pet-social-media-apps): Instagram organic reach for pet accounts has collapsed. We compare dedicated pet social apps and where pet communities are still active in 2026.
+- [Best Dog Playdate Apps in 2026: Safer Alternatives to the Dog Park](https://hushku.app/resources/best-pet-dating-playdate-apps): Dog parks are unpredictable. We compare playdate apps and groups for finding vaccinated, well-matched playmates for controlled socialization.
+- [Best Pet Sitting Apps of 2026: Trust, Insurance, and Background Check Rankings](https://hushku.app/resources/best-pet-sitting-apps): Someone needs your house keys and your pet's trust. We compare Rover, Care.com and others on background checks, insurance cover and what happens if a sitter cancels.
+- [Best Pet Health Tracking Apps of 2026: Vaccination Records, Logs & Vet Integration](https://hushku.app/resources/best-pet-health-parenting-apps): Stop losing your pet's vaccination records. We ranked the best health tracking apps for managing vet records, vaccine schedules, and medication logs in 2026.
+- [Best Telehealth Vet Apps of 2026: Who You Can Reach at 2 AM](https://hushku.app/resources/best-virtual-vet-telehealth-apps): Pawp and Vetster compared on availability, who you actually speak to, emergency cover and whether they can prescribe medication.
+- [Best Pet Adoption Apps of 2026: Which Platforms Actually Get Applications Reviewed](https://hushku.app/resources/best-pet-adoption-rescue-apps): How the main pet adoption apps handle applications, why so many go unanswered, and which platforms are modernizing the rescue process.
+- [Best Apps for Pet Fostering in 2026: Solving the Logistics That Burn Fosters Out](https://hushku.app/resources/best-pet-fostering-network-apps): Most fosters quit due to poor organizational communication, not lack of willingness. We review the apps actually solving medication schedules, records, and supply coordination.
+- [Best GPS Pet Tracker Apps of 2026: Refresh Rate, Coverage and True Cost](https://hushku.app/resources/best-gps-pet-tracking-apps): The GPS tracker detail most reviews skip is refresh rate. Fi and Tractive compared on live tracking, battery life, coverage and three-year cost.
+- [Best Lost Pet Apps of 2026: Alert Speed and Shelter Integration Compared](https://hushku.app/resources/best-lost-pet-recovery-apps): The first two hours are critical. We compare how the leading recovery apps spread alerts, connect to shelters and mobilise local help.
+- [Best Dog Training Apps of 2026: AI Feedback vs. Live Trainers vs. Curriculum Apps](https://hushku.app/resources/best-dog-training-apps): Puppr, Dogo, and AI video analysis compared head-to-head. We compare which training approaches change behaviour and which only get short-term compliance.
+- [Best Pet Camera Apps of 2026: Smart Alerts, Storage Cost, and Furbo Alternatives](https://hushku.app/resources/best-pet-camera-monitoring-apps): Furbo's parent company faced serious financial difficulties. We compare the main pet camera apps on alerts, storage cost and separation anxiety support.
+- [Best Pet Diet Apps of 2026: Calorie Tracking, Food Databases, and Vet Nutrition Tools](https://hushku.app/resources/best-pet-diet-nutrition-apps): 60% of US pets are overweight. We compare pet nutrition apps on food databases, calorie calculations and veterinary nutritionist involvement.
+- [Best Pet First Aid Apps of 2026: Offline Capability and Emergency Accuracy Ranked](https://hushku.app/resources/best-pet-first-aid-apps): In an emergency you need an app that works without internet. We ranked pet first aid apps on offline functionality, poison database accuracy, and vet review dates.
+- [Best Pet Insurance Comparison Apps of 2026: Beyond the Premium Quote](https://hushku.app/resources/best-pet-insurance-estimators): Most pet insurance apps are lead-generation in disguise. We evaluated which comparison tools actually show deductibles, reimbursement percentages, and pre-existing condition terms.
+- [Best Pet Photography Apps of 2026: AI Tracking, Burst Mode, and Fur-Ready Editing](https://hushku.app/resources/best-pet-photography-apps): Getting sharp dog photos requires AI subject tracking, fast burst mode, and attention-grabbing tools. We compare the apps that solve each challenge of pet photography.
+- [Best Pet Travel Apps of 2026: Finding Hotels That Actually Accept Your Dog](https://hushku.app/resources/best-pet-travel-hotel-finder-apps): 'Pet-friendly' is the most abused hotel marketing term. We compare travel apps on how current their pet policies are, fee transparency and weight-limit filters for large dogs.
+- [Chewy Alternatives: The Best Pet Food Delivery Apps of 2026](https://hushku.app/resources/best-pet-ecommerce-shopping-apps): Alternatives to Chewy compared: Amazon Subscribe & Save, Petco, PetSmart, Walmart and 1-800-PetMeds on auto-ship, same-day delivery and Rx diets.
+- [Best Dog Park Finder Apps of 2026: Real-Time Crowd Data and Safety Reporting](https://hushku.app/resources/best-dog-park-finder-apps): Static park directories are useless. We compare dog park apps on live crowd data, incident reports and amenity accuracy, the features that matter for safe visits.
+- [Best All-in-One Pet Apps of 2026: Does Consolidation Actually Work?](https://hushku.app/resources/best-all-in-one-pet-super-apps): The average pet owner has 7+ separate pet apps. We look at whether all-in-one pet apps can really replace specialist ones.
+- [Best Pet Care Apps of 2026: Health Records, Reminders and Shared Care Compared](https://hushku.app/resources/best-pet-care-apps): The leading pet care apps compared on health records, reminders, shared care and emergency preparedness, and what each one leaves out.
+- [Best Family Pet Care Apps for Sharing Care at Home](https://hushku.app/resources/best-family-pet-care-apps): The best apps for sharing pet care with your family, roommates and sitter, compared on shared reminders, care logs and health records. Pricing checked October 2026.
+
+## More
+- [All guides](https://hushku.app/resources)
+- [Templates](https://hushku.app/templates)
+- [Help center](https://hushku.app/help-center)
+- [About and editorial standards](https://hushku.app/about/editorial)

@@ -1,0 +1,16 @@
+import type { StatArticle } from "./types";
+import { petOwnership } from "./pet-ownership";
+import { animalShelter } from "./animal-shelter";
+import { petInsurance } from "./pet-insurance";
+
+export type { StatArticle, StatSection, StatSource } from "./types";
+
+/** Researched statistics pages. Every figure carries a source; add a page only with sources in hand. */
+export const STAT_ARTICLES: StatArticle[] = [petOwnership, animalShelter, petInsurance];
+export const getStatArticle = (slug: string) => STAT_ARTICLES.find((a) => a.slug === slug);
+
+/** Words of body copy, for the editorial length check. */
+export function wordCount(a: StatArticle) {
+  const parts = [a.answer, ...a.keyStats, ...a.sections.flatMap((s) => [s.h, ...s.p, ...(s.list ?? []), ...(s.table ? s.table.rows.flat().map(String) : [])]), ...a.method, ...a.faqs.flatMap((f) => [f.q, f.a])];
+  return parts.join(" ").replace(/\[[a-z0-9]+\]/g, "").split(/\s+/).filter(Boolean).length;
+}

@@ -252,7 +252,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
             align="start"
             eyebrow={`${kind === "dog" ? "Dog" : "Cat"} breed comparison`}
             title={`${c.a.name} vs ${c.b.name}`}
-            lead={`How the two compare on size, temperament, training, grooming and health, and which suits your home.${facts.length ? " " + facts.join(" ") : ""}`}
+            lead={`${c.a.name} vs ${c.b.name}, or ${c.b.name} vs ${c.a.name}: how the two compare on size, temperament, training, grooming and health, and which suits your home.${facts.length ? " " + facts.join(" ") : ""}`}
           />
           <div className="grid grid-cols-2 gap-3 md:gap-6">
             {[c.a, c.b].map((br) => (

@@ -14,6 +14,7 @@ import { TOOLS, TOOLS_REVIEWED_ISO } from "./data/tools";
 import { breedsByAnimal, BREED_CONTENT_UPDATED } from "./data/breeds";
 import { FOODS } from "./data/foods";
 import { VACCINE_PAGES } from "./data/vaccine-schedules";
+import { BREED_LISTS, MIX_HUBS } from "./data/breeds/lists";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://hushku.app";
 /** When the site's own pages last changed. Update it when they change, not on every build. */
@@ -202,7 +203,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // One entry per URL: the generated routes win over any hand-listed duplicate.
-  const all = [...STATIC_ROUTES, ...resourceRoutes, ...templateRoutes, ...breedRoutes, ...questionRoutes, ...compareRoutes];
+  const collectionRoutes: MetadataRoute.Sitemap = [
+    ...BREED_LISTS.map((l) => ({ url: `${BASE_URL}/breeds/lists/${l.slug}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) })),
+    ...MIX_HUBS.map((h) => ({ url: `${BASE_URL}/breeds/mixes/${h.slug}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date(BREED_CONTENT_UPDATED) })),
+  ];
+
+  const all = [...collectionRoutes, ...STATIC_ROUTES, ...resourceRoutes, ...templateRoutes, ...breedRoutes, ...questionRoutes, ...compareRoutes];
   const byUrl = new Map<string, MetadataRoute.Sitemap[number]>();
   for (const entry of all) byUrl.set(entry.url, entry);
   return [...byUrl.values()];

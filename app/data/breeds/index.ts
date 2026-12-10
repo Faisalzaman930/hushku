@@ -61,5 +61,5 @@ export function getBreed(animal: string, slug: string): AnyBreed | undefined {
 }
 
 /** Date the breed guides were last rewritten and fact-checked. Change it only when the content changes. */
-export const BREED_CONTENT_UPDATED = "2026-10-14";
+export const BREED_CONTENT_UPDATED = "2026-12-11";
 export const BREED_CONTENT_PUBLISHED = "2026-06-12";

@@ -12,12 +12,23 @@ import { generateBreedContent, generateCatContent } from "../../../data/breeds/c
 import { relatedDogs, relatedCats, mixesOf } from "../../../data/breeds/related";
 import type { BreedDoc, CatBreedDoc, BreedScores, CatScores, AnyBreed } from "../../../data/breeds";
 import { comparisonsFor } from "../../../data/breeds/comparisons";
+import { mixHubForParent } from "../../../data/breeds/lists";
 import { dogTitle, dogDescription, DOG_ALIASES, parentNames } from "../../../data/breeds/seo";
 
 function clamp(text: string, max: number) {
   if (text.length <= max) return text;
   const cut = text.slice(0, max - 1);
   return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,:;]$/, "") + "…";
+}
+
+/** "8 to 18 pounds" -> "4–8 kg", for readers outside the US. */
+function toKg(v: string) {
+  const m = v.match(/(\d+(?:\.\d+)?)\s*to\s*(\d+(?:\.\d+)?)\s*pounds/);
+  return m ? `${Math.round(+m[1] * 0.4536)}–${Math.round(+m[2] * 0.4536)} kg` : null;
+}
+function toCm(v: string) {
+  const m = v.match(/(\d+(?:\.\d+)?)\s*to\s*(\d+(?:\.\d+)?)\s*inches/);
+  return m ? `${Math.round(+m[1] * 2.54)}–${Math.round(+m[2] * 2.54)} cm` : null;
 }
 
 const UPDATED_LABEL = new Date(BREED_CONTENT_UPDATED + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
@@ -244,7 +255,8 @@ export default async function BreedPage({ params }: { params: Promise<{ animal: 
                 const facts = [
                   aka.length ? { k: "Also called", v: aka.join(", ") } : null,
                   parents.length === 2 && !/\bmix\b/i.test(dog.name) ? { k: "Cross", v: `${parents[0]} × ${parents[1]}` } : null,
-                  dog.weight ? { k: "Weight", v: dog.weight } : null,
+                  dog.weight ? { k: "Weight", v: `${dog.weight}${toKg(dog.weight) ? ` (${toKg(dog.weight)})` : ""}` } : null,
+                  dog.height ? { k: "Height", v: `${dog.height}${toCm(dog.height) ? ` (${toCm(dog.height)})` : ""}` } : null,
                   dog.lifeSpan ? { k: "Lifespan", v: dog.lifeSpan } : null,
                 ].filter((f): f is { k: string; v: string } => !!f);
                 return facts.length ? (
@@ -420,6 +432,11 @@ export default async function BreedPage({ params }: { params: Promise<{ animal: 
           {mixes.length ? (
             <div className="flex flex-col gap-6">
               <h2 className={h2}>{breed.name} mixes</h2>
+              {mixHubForParent(breed.slug) ? (
+                <p className="text-[17px] leading-[26px] text-label-2">
+                  Compare them all on one page: <Link href={`/breeds/mixes/${mixHubForParent(breed.slug)!.slug}`} className="font-medium text-label underline underline-offset-[3px]">{mixHubForParent(breed.slug)!.title}</Link>.
+                </p>
+              ) : null}
               <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-6">
                 {mixes.map((m) => <BreedCard key={m.slug} b={m} animal="dogs" />)}
               </ul>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { breedsByAnimal, ANIMAL_LABELS } from "../../data/breeds";
 import type { BreedDoc, CatBreedDoc } from "../../data/breeds";
+import { BREED_LISTS, MIX_HUBS } from "../../data/breeds/lists";
 import BreedFilter, { type BreedListItem } from "./BreedFilter";
 
 export const dynamicParams = false;
@@ -89,6 +90,29 @@ export default async function AnimalBreedsPage({ params }: { params: Promise<{ a
           <BreedFilter animal={animal} breeds={items} groupLabel={isCat ? "Origin" : "Group"} />
         </div>
       </section>
+
+      {!isCat ? (
+        <section className="px-4 pb-16 md:px-8">
+          <div className="mx-auto grid max-w-[1200px] gap-10 lg:grid-cols-2">
+            <div className="flex flex-col gap-4">
+              <h2 className="text-[26px] leading-[1.2] font-semibold tracking-[-0.01em] text-label">Find a breed by lifestyle</h2>
+              <ul className="flex flex-wrap gap-2">
+                {BREED_LISTS.map((l) => (
+                  <li key={l.slug}><Link href={`/breeds/lists/${l.slug}`} className="inline-flex min-h-11 items-center rounded-full bg-surface px-4 text-[15px] font-medium text-label hover:bg-separator">{l.title}</Link></li>
+                ))}
+              </ul>
+            </div>
+            <div className="flex flex-col gap-4">
+              <h2 className="text-[26px] leading-[1.2] font-semibold tracking-[-0.01em] text-label">Mixes by parent breed</h2>
+              <ul className="flex flex-wrap gap-2">
+                {MIX_HUBS.map((h) => (
+                  <li key={h.slug}><Link href={`/breeds/mixes/${h.slug}`} className="inline-flex min-h-11 items-center rounded-full bg-surface px-4 text-[15px] font-medium text-label hover:bg-separator">{h.title}</Link></li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {intro ? (
         <section className="bg-bg-2 px-4 py-16 md:px-8 md:py-24">

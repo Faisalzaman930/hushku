@@ -5,6 +5,7 @@ import { petInsurance } from "./pet-insurance";
 import { dogOwnership, catOwnership, petIndustry, byGeneration } from "./ownership-pages";
 import { dogAdoption, catAdoption, shelterEuthanasia } from "./shelter-pages";
 import { dogBite, petObesity, breedPopularity, petPoisoning, costOfPet, ukOwnership } from "./health-cost-pages";
+import { lostPets, dogLifespan, catLifespan, vetCosts, petHousing } from "./research-pages";
 import { catInsurance, insuranceCanada, insuranceByState } from "./insurance-pages";
 
 export type { StatArticle, StatSection, StatSource } from "./types";
@@ -14,7 +15,8 @@ export const STAT_ARTICLES: StatArticle[] = [
   petOwnership, dogOwnership, catOwnership, byGeneration, petIndustry,
   animalShelter, dogAdoption, catAdoption, shelterEuthanasia,
   petInsurance, catInsurance, insuranceCanada, insuranceByState,
-  costOfPet, petObesity, petPoisoning, dogBite, breedPopularity, ukOwnership,
+  costOfPet, vetCosts, petObesity, petPoisoning, dogBite, breedPopularity, ukOwnership,
+  dogLifespan, catLifespan, lostPets, petHousing,
 ];
 export const getStatArticle = (slug: string) => STAT_ARTICLES.find((a) => a.slug === slug);
 

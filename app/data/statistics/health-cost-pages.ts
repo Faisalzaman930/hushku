@@ -476,10 +476,10 @@ export const ukOwnership: StatArticle = {
   slug: "uk-pet-ownership-statistics",
   title: "UK pet ownership statistics",
   seoTitle: "UK Pet Ownership Statistics 2026: Dogs, Cats and Rabbits",
-  description: "30% of UK adults own a dog and 24% own a cat. UK dog, cat and rabbit populations by year from PDSA's PAW Report, with sources.",
-  answer: "In PDSA's 2025 survey, 30% of UK adults owned a dog and 24% owned a cat, giving estimated populations of 11.1 million dogs and 10.5 million cats. PDSA's 2026 report says the dog population has since fallen and cats are again the UK's most popular pet.",
+  description: "27% of UK adults own a dog and 24% own a cat in 2026. UK dog, cat and rabbit populations by year from PDSA's PAW Report, with sources.",
+  answer: "In PDSA's 2025 survey, 30% of UK adults owned a dog and 24% owned a cat, giving estimated populations of 11.1 million dogs and 10.5 million cats. PDSA's 2026 report puts dogs at 27% of adults and 10.2 million animals, with cats now ahead at 11.3 million.",
   ...D,
-  dataYear: "2025 figures, with the 2026 headline",
+  dataYear: "2025 and 2026 figures",
   keyStats: [
     "30% of UK adults owned a dog in 2025: an estimated 11.1 million dogs.",
     "24% owned a cat: an estimated 10.5 million cats.",
@@ -507,14 +507,14 @@ export const ukOwnership: StatArticle = {
       table: {
         caption: "Estimated UK pet populations (PDSA PAW Report)",
         head: ["Year", "Dogs", "Cats", "Rabbits"],
-        rows: [["2019", "9.9 million", "10.9 million", "900,000"], ["2021", "9.6 million", "10.7 million", "900,000"], ["2022", "10.2 million", "11.1 million", "1.0 million"], ["2024", "10.6 million", "10.8 million", "800,000"], ["2025", "11.1 million", "10.5 million", "700,000"]],
+        rows: [["2019", "9.9 million", "10.9 million", "900,000"], ["2021", "9.6 million", "10.7 million", "900,000"], ["2022", "10.2 million", "11.1 million", "1.0 million"], ["2024", "10.6 million", "10.8 million", "800,000"], ["2025", "11.1 million", "10.5 million", "700,000"], ["2026", "10.2 million", "11.3 million", "700,000"]],
       },
     },
     {
       id: "2026",
       h: "What changed in 2026",
       p: [
-        "PDSA's 2026 report describes a reversal: the estimated dog population has fallen, and cats have regained their position as the UK's most popular pet [paw26]. We have not been able to read the 2026 population figures themselves, so the numbers on this page are from the 2025 edition.",
+        "PDSA's 2026 report describes a reversal: the estimated dog population has fallen, and cats have regained their position as the UK's most popular pet [paw26]. It estimates 10.2 million dogs, owned by 27% of adults, and 11.3 million cats, owned by 24%. Rabbits are unchanged at about 700,000 [pops]. The rest of this page uses the fuller 2025 edition.",
         "The change comes as costs rise. In April 2026 PDSA warned of a growing pet health inequality problem as the cost of living and the rising cost of pet ownership combine [petflation].",
       ],
     },
@@ -542,7 +542,7 @@ export const ukOwnership: StatArticle = {
   faqs: [
     { q: "What percentage of UK adults own a dog?", a: "30% in PDSA's 2025 survey, an estimated 11.1 million dogs." },
     { q: "How many cats are there in the UK?", a: "An estimated 10.5 million in 2025, with 24% of UK adults owning a cat." },
-    { q: "Are there more dogs or cats in the UK?", a: "In 2025 PDSA estimated more dogs (11.1 million) than cats (10.5 million). Its 2026 report says the dog population has fallen and cats are again the most popular pet." },
+    { q: "Are there more dogs or cats in the UK?", a: "In 2025 PDSA estimated more dogs (11.1 million) than cats (10.5 million). Its 2026 report estimates 10.2 million dogs and 11.3 million cats, so cats are again the most popular pet." },
     { q: "What percentage of UK adults own a pet?", a: "51% in 2024, according to PDSA, down from 53% in 2023." },
   ],
   sources: [

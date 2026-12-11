@@ -218,7 +218,7 @@ export const petIndustry: StatArticle = {
       h: "Pet spending by category",
       p: [
         "Food is the core of the industry. Pet food and treats accounted for $68.3 billion, about 43 cents of every dollar. Veterinary care and products followed at $41 billion [pfp].",
-        "The smallest category grew fastest. Other services, which covers boarding, grooming, training, sitting and walking, rose 8% to $14.3 billion. Supplies, live animals and over-the-counter medicines rose 4.4%, and food and veterinary care each rose about 3% [pfp].",
+        "The smallest category grew fastest. Other services, a category that includes grooming and pet insurance alongside other non-veterinary services, rose 8% to $14.3 billion. Supplies, live animals and over-the-counter medicines rose 4.4%, and food and veterinary care each rose about 3% [pfp].",
       ],
       table: {
         caption: "US pet industry spending by category",

@@ -7,6 +7,12 @@ import { dogAdoption, catAdoption, shelterEuthanasia } from "./shelter-pages";
 import { dogBite, petObesity, breedPopularity, petPoisoning, costOfPet, ukOwnership } from "./health-cost-pages";
 import { lostPets, dogLifespan, catLifespan, vetCosts, petHousing } from "./research-pages";
 import { catInsurance, insuranceCanada, insuranceByState } from "./insurance-pages";
+import { emergencyVetCost, veterinarianShortage, petTelehealth, seniorPets, spayNeuter } from "./vet-health-pages";
+import { communityCats, petFostering, petRehoming, wherePeopleGetPets, puppiesAndKittens } from "./welfare-pages";
+import { dogWalking, petSittingBoarding, petGrooming, dogTraining, petFoodIndustry } from "./services-pages";
+import { petsMentalHealth, petsWorkplace, petLossGrief, petTravel, petTech } from "./society-pages";
+import { mixedBreedDog, dogTheft, animalCruelty, costOfOwningACat, petInsuranceCostByState } from "./topic-pages";
+import { canadaPetOwnership, australiaPetOwnership, worldwidePetOwnership } from "./international-pages";
 
 export type { StatArticle, StatSection, StatSource } from "./types";
 
@@ -17,6 +23,12 @@ export const STAT_ARTICLES: StatArticle[] = [
   petInsurance, catInsurance, insuranceCanada, insuranceByState,
   costOfPet, vetCosts, petObesity, petPoisoning, dogBite, breedPopularity, ukOwnership,
   dogLifespan, catLifespan, lostPets, petHousing,
+  canadaPetOwnership, australiaPetOwnership, worldwidePetOwnership,
+  wherePeopleGetPets, puppiesAndKittens, mixedBreedDog, seniorPets,
+  communityCats, petFostering, petRehoming, spayNeuter, animalCruelty, dogTheft,
+  costOfOwningACat, petInsuranceCostByState, emergencyVetCost, veterinarianShortage, petTelehealth,
+  petFoodIndustry, dogWalking, petSittingBoarding, petGrooming, dogTraining,
+  petsMentalHealth, petsWorkplace, petLossGrief, petTravel, petTech,
 ];
 export const getStatArticle = (slug: string) => STAT_ARTICLES.find((a) => a.slug === slug);
 

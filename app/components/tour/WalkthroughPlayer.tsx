@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from "lucide-react";
-import { SCREEN_ALT, type AppScreen } from "../ui";
+import { SCREEN_ALT, screenSrc, type AppScreen } from "../ui";
 import { resolveRoute } from "./routes";
 import { boxFor, type Box, type TourStep } from "./types";
 
@@ -118,7 +118,7 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
   useEffect(() => {
     new Set(beats.map((b) => b.screen)).forEach((s) => {
       const img = new window.Image();
-      img.src = `/app-ui/${s}.webp`;
+      img.src = screenSrc(s);
     });
   }, [beats]);
 
@@ -260,7 +260,7 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
                     : `translate(${(0.5 - cam.cx * cam.z) * 100}%, ${(0.5 - cam.cy * cam.z) * 100}%) scale(${cam.z})`,
                 }}
               >
-                <Image src={`/app-ui/${beat.screen}.webp`} alt={SCREEN_ALT[beat.screen]} fill unoptimized loading="eager" className="object-cover" />
+                <Image src={screenSrc(beat.screen)} alt={SCREEN_ALT[beat.screen]} fill unoptimized loading="eager" className="object-cover" />
                 {beat.box ? (
                   <span
                     aria-hidden

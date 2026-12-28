@@ -165,8 +165,8 @@ export const SCREEN_ALT: Record<AppScreen, string> = {
   notifications: "Hushku notifications: a care team invite, a care reminder and a playdate invite",
   "remind-sheet": "Send a reminder sheet: choosing which care team member to remind about Heartworm tablet",
   "add-reminder": "New reminder form with type, title, date, time and repeat",
-  "health-records": "Health records list: vaccination, vet visit, medication and lab report",
-  weight: "Weight tracker with current weight, a trend chart and history",
+  "health-records": "Bella’s Health Records: 73 days until her next rabies vaccine, with a vet visit, medication and lab report in the history",
+  weight: "Weight Tracker: Bella at 13.2 kg, a six-month trend chart and past weights",
   filters: "Discover filters: looking for, location, distance, pet type, gender and breed",
   "request-confirm": "Confirmation sheet: Send playdate invite?",
   listing: "Adoption listing for Miso, a Scottish Fold, posted by a verified shelter",
@@ -182,14 +182,23 @@ export const SCREEN_ALT: Record<AppScreen, string> = {
   privacy: "Account privacy: public or private, who can add you to their Circle, blocked accounts",
   "notification-settings": "Notification settings with switches for each kind of notification",
   "home-lower": "Hushku Home scrolled down: the Care Team and cards for weight, health records, parasite prevention and heat",
-  "flea-tick": "Flea and tick tracker with the next treatment and history",
-  "heat-cycle": "Heat and season tracker with the next estimated cycle and history",
+  "flea-tick": "Parasite Prevention: Bella is on track, with her next two treatments and past doses",
+  "heat-cycle": "Heat & Season: the next expected heat on a calendar, the usual cycle length and past cycles",
   "discover-adopt": "Discover’s Adopt tab with pets looking for a home nearby",
   "listing-requests": "An owner’s adoption screen: people interested, Accept, Decline and Choose as adopter",
   profile: "Your Hushku profile: your pets, Circle, listings and settings",
   settings: "Hushku Settings: account, privacy, blocked accounts, notifications, log out and delete account",
   "pet-switcher": "Switch pet sheet on Home: Bella and Luna you own, and Pepper you help care for",
 };
+
+/** Redrawn screens get a new file name, so no visitor is served the old picture from a cache. */
+const SCREEN_FILE: Partial<Record<AppScreen, string>> = {
+  weight: "weight-tracker",
+  "health-records": "health-records-list",
+  "flea-tick": "parasite-prevention",
+  "heat-cycle": "heat-season",
+};
+export const screenSrc = (screen: AppScreen) => `/app-ui/${SCREEN_FILE[screen] ?? screen}.webp`;
 
 /** A phone showing a real Hushku app screen. The web never shows a working feature. */
 export function Device({
@@ -216,7 +225,7 @@ export function Device({
       <div className={cx("relative bg-[#1C1C1E] shadow-[inset_0_0_0_2px_#3A3A3C,0_0_0_1px_rgba(255,255,255,0.08),0_24px_60px_rgba(29,27,25,0.18)]", w)}>
         <div className={cx("relative aspect-[393/852] overflow-hidden bg-bg-2", r)}>
           <Image
-            src={`/app-ui/${screen}.webp`}
+            src={screenSrc(screen)}
             alt={SCREEN_ALT[screen]}
             fill
             sizes={size === "sm" ? "220px" : "280px"}

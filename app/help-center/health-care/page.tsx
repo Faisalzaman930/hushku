@@ -54,7 +54,7 @@ export default function Page() {
   },
   {
     "id": "flea",
-    "title": "Flea and tick",
+    "title": "Parasite prevention: flea, tick and worm",
     "body": "Log the treatment (for example, NexGard), the date you gave it, and how often it repeats: every one, two or three months."
   },
   {

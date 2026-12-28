@@ -39,11 +39,11 @@ export default function HealthPage() {
         { icon: ClipboardList, title: "Today’s care", body: "A checklist of walks, meals and medication. Tick things off and see who did them: “Done by Sarah”." },
         { icon: CalendarDays, title: "What’s coming up", body: "Vaccinations, vet visits and treatments due soon, with the date and time." },
         { icon: FileHeart, title: "Records that travel", body: "Vaccinations, vet visits and medication in one place, ready for your next appointment." },
-        { icon: Users, title: "A care team", body: "Invite family or a sitter as a caregiver or viewer, and send a gentle reminder when something’s due." },
+        { icon: Users, title: "A care team", body: "Invite family or a sitter as a Caregiver or Care Manager, and send a gentle reminder when something’s due." },
       ]}
       faqs={[
         { q: "Can I use the care tools on the website?", a: "No. Reminders, logs and records live in the Hushku app for iPhone and Android, coming soon to the App Store and Google Play. Our free web tools, like the pet age calculator, work in the browser." },
-        { q: "Can more than one person look after the same pet?", a: "Yes. Invite people to your pet’s care team as a caregiver, who can log care, or a viewer, who can see it." },
+        { q: "Can more than one person look after the same pet?", a: "Yes. Invite people to your pet’s care team as a Caregiver, who helps with daily care, or a Care Manager, who can also manage tasks and health records." },
         { q: "I have more than one pet.", a: "Add them all and switch between them at the top of the Home tab." },
         { q: "Does Hushku give medical advice?", a: "No. Hushku keeps your pet’s records and reminders organised. Always ask your vet about your pet’s health." },
         { q: "Is it free?", a: "Yes. Every health and care feature is free." },

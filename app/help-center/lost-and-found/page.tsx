@@ -27,7 +27,7 @@ export default function Page() {
       "Open the Alerts tab and tap Report a lost pet.",
       "Choose whose pet it is: My pet, or A pet I’m helping (a stray, a rescue or a pet in your care).",
       "Add photos, the pet’s name, breed, and colour or markings.",
-      "Set when and roughly where they were last seen. Choose Not sure if you don’t know the time.",
+      "Set when and roughly where they were last seen. The time is optional.",
       "Add anything that helps, like how to approach your pet, and a reward if you want to offer one.",
       "Post the report."
     ],

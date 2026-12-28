@@ -18,8 +18,8 @@ interface ToolIllustrationProps {
 }
 
 const ToolIllustration = ({ type, className = "" }: ToolIllustrationProps) => {
-  const brandStart = "#1C1C1E";
-  const brandEnd = "#007AFF";
+  const brandStart = "#007AFF";
+  const brandEnd = "#5AC8FA";
 
   const renderIllustration = () => {
     switch (type) {

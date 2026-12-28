@@ -177,7 +177,7 @@ export default function Home() {
             title="Lost, then found."
             lead="Post a report in a minute: photos, when and roughly where they were last seen, and a reward if you like. People nearby see it in the Alerts tab and can reach you in the app."
           >
-            <TextLink href="/lost-and-found" className="!text-[#FFFFFF]">How reports work</TextLink>
+            <TextLink href="/lost-and-found" className="!text-[#64B0FF]">How reports work</TextLink>
           </SectionHeader>
           <div className="flex justify-center">
             <Device screen="alerts" />
@@ -236,7 +236,7 @@ export default function Home() {
                 <tr>
                   <th scope="col" className="border-b border-separator p-4"><span className="sr-only">Feature</span></th>
                   <th scope="col" className="rounded-t-[14px] border-b border-separator bg-brand-tint p-4 font-semibold text-label">
-                    <span className="inline-flex items-center gap-1.5 text-brand">
+                    <span className="inline-flex items-center gap-1.5 text-accent">
                       <HushkuLogo variant="mark" className="h-5 w-auto" title="" />
                       <span className="text-label">Hushku</span>
                     </span>

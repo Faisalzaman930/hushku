@@ -69,7 +69,7 @@ export function SectionHeader({
   return (
     <div className={cx("flex max-w-[880px] flex-col gap-3", align === "center" ? "mx-auto items-center text-center" : "items-start")}>
       {eyebrow ? (
-        <p className={cx("text-[15px] font-semibold leading-5", dark ? "text-[#FFFFFF]" : "text-brand-text")}>{eyebrow}</p>
+        <p className={cx("text-[15px] font-semibold leading-5", dark ? "text-[#64B0FF]" : "text-brand-text")}>{eyebrow}</p>
       ) : null}
       <Tag className={cx("font-semibold text-balance", sizes[size], dark ? "text-[#F5F5F7]" : "text-label")}>{title}</Tag>
       {lead ? (

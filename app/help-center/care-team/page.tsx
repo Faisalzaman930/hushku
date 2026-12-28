@@ -3,7 +3,7 @@ import HelpArticle from "../../components/HelpArticle";
 
 const TITLE = "Care Team: Share a Pet’s Care, Step by Step";
 const DESC =
-  "How to invite your partner, family or sitter to your pet’s Care Team in Hushku, choose caregiver or viewer, send a reminder, and remove someone.";
+  "How to invite your partner, family or sitter to your pet’s Care Team in Hushku, choose Care Manager or Caregiver, send a reminder, and remove someone.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -28,8 +28,8 @@ export default function Page() {
           steps: [
             "On Home, scroll to Care Team and tap it.",
             "Tap the + at the top right.",
-            "Search by username or email and choose the person.",
-            "Choose a role: Caregiver or Viewer.",
+            "Search by name or username and tap the person.",
+            "Choose a role: Care Manager or Caregiver. Tap Compare roles to see what each can do.",
             "Tap Send Invite. They’ll get a notification to accept or decline.",
           ],
         },
@@ -38,8 +38,8 @@ export default function Page() {
           title: "Roles",
           bullets: [
             "Owner: manages the pet and the team, and can invite, cancel or remove people.",
-            "Caregiver: can help manage the pet’s care, such as ticking off tasks, logging care and adding records.",
-            "Viewer: can see the pet’s care but not change it.",
+            "Care Manager: everything a Caregiver can do, plus adding and editing tasks, reminders and health records, and assigning tasks.",
+            "Caregiver: sees the care plan and health records, completes tasks, logs activities and gets reminders.",
           ],
         },
         {
@@ -60,7 +60,7 @@ export default function Page() {
         {
           id: "manage",
           title: "Remove someone or cancel an invite",
-          body: "Open Care Team from Home. As the owner, tap ⋯ next to a member to remove them, or next to an invite to cancel it.",
+          body: "Open Care Team from Home. As the owner, tap ⋯ next to a member to change their role or remove them, or next to an invite to cancel it.",
           note: "Each pet has its own care team. Adding someone to your dog’s team doesn’t give them access to your other pets.",
         },
         {
@@ -71,7 +71,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "Does it cost anything to add people?", a: "No. Hushku is free, and so is adding people to a care team." },
-        { q: "Can a caregiver invite other people?", a: "No. Only the owner can invite, cancel invites or remove members." },
+        { q: "Can a Caregiver or Care Manager invite other people?", a: "No. Only the owner can invite, cancel invites or remove members." },
         { q: "Can I be on more than one care team?", a: "Yes. Every pet you help with appears in your pet switcher on Home." },
       ]}
     />

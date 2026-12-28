@@ -16,7 +16,7 @@ const PHASES: Phase[] = [
     lead: "Everything here is built and working in the Hushku app, ready for launch on the App Store and Google Play.",
     items: [
       { icon: HeartPulse, title: "Health and care", body: "Care reminders, a quick log for meals, water, walks and potty breaks, weight, health records, flea and tick, and heat cycles." },
-      { icon: Users, title: "Care team", body: "Invite family or a sitter as a caregiver or viewer, so everyone sees what’s been done." },
+      { icon: Users, title: "Care team", body: "Invite family or a sitter as a Caregiver or Care Manager, so everyone sees what’s been done." },
       { icon: Search, title: "Discover", body: "Pets, adoption, fostering and shelters near you, with filters for distance, species and purpose." },
       { icon: MessageCircle, title: "Requests and chat", body: "Ask about a walk, playdate, mating or adoption. When it’s accepted, a chat opens with photos, video and voice notes." },
       { icon: Bell, title: "Lost, found and rescue alerts", body: "Report a pet with photos and an approximate area. People nearby see it in Alerts." },

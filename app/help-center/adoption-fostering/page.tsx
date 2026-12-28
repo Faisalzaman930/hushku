@@ -34,7 +34,7 @@ export default function Page() {
     "title": "Send an adoption request",
     "steps": [
       "Open the listing.",
-      "Tap the adoption request button and confirm.",
+      "Tap Request to adopt.",
       "The person who posted it reviews requests and chooses who to talk to."
     ],
     "note": "You can withdraw a request any time before it’s accepted."
@@ -44,9 +44,9 @@ export default function Page() {
     "title": "Post a pet for adoption or foster",
     "body": "If you need to rehome a pet, or need someone to look after one for a while, post a listing.",
     "steps": [
-      "Start a new listing in Discover.",
-      "Choose Adoption or Foster.",
-      "Add photos and the basics: pet type, breed, age, gender and size.",
+      "Open Discover.",
+      "Open the Adopt tab to post for adoption, or Foster to find a foster, and tap +.",
+      "Add photos and the basics: pet type, breed, age, gender and, for adoption, size.",
       "Add what people should know, any special care, and for fosters how long you need.",
       "Post it. You can edit, pause or remove it later from your profile."
     ]

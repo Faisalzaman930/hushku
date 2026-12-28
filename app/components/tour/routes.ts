@@ -47,9 +47,11 @@ const TAPS: Partial<Record<AppScreen, Record<string, { at: string | Box; to: App
   welcome: {},
   role: {
     Shelter: { at: "role-shelter", to: "shelter-signup", label: "Choose Shelter, then Continue" },
-    "Add your pet": { at: "continue", to: "add-pet", label: "Choose Pet owner, then Continue" },
   },
   "care-team": { "+": { at: "header-action", to: "invite-member", label: "Tap +" } },
+  "invite-member": { "Choose a person": { at: "person", to: "invite-role", label: "Tap the person" } },
+  "post-listing": { "Scroll down": { at: "basics", to: "post-listing-lower", label: "Scroll down" } },
+  "lost-report": { "Scroll down": { at: "last-seen", to: "lost-report-lower", label: "Scroll down" } },
   discover: {
     Filters: { at: "filters", to: "filters", label: "Tap Filters" },
     "Tap a pet": { at: [4, 19, 92, 46], to: "pet-profile", label: "Tap a pet" },
@@ -78,6 +80,8 @@ const TAPS: Partial<Record<AppScreen, Record<string, { at: string | Box; to: App
   settings: {
     Notifications: { at: "notifications-row", to: "notification-settings", label: "Tap Notifications" },
     "Account privacy": { at: "privacy-row", to: "privacy", label: "Tap Account privacy" },
+    "Circle additions": { at: "circle-row", to: "circle-additions", label: "Tap Circle additions" },
+    "Scroll down": { at: "blocked-row", to: "settings-lower", label: "Scroll down" },
   },
   alerts: {
     "+": { at: "report", to: "lost-report", label: "Tap +" },

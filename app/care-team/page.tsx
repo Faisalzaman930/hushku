@@ -6,7 +6,7 @@ import {
   Briefcase,
   Check,
   ChevronRight,
-  Eye,
+  ClipboardList,
   HeartHandshake,
   Home,
   LifeBuoy,
@@ -51,16 +51,17 @@ const HOUSEHOLDS = [
 
 const ROLES: { label: string; values: [boolean, boolean, boolean] }[] = [
   { label: "See today’s care, reminders and records", values: [true, true, true] },
-  { label: "Tick off tasks and log meals, water, walks and potty breaks", values: [true, true, false] },
-  { label: "Add reminders and health records", values: [true, true, false] },
+  { label: "Complete tasks and log meals, water, walks and potty breaks", values: [true, true, true] },
   { label: "Get reminders from the team", values: [true, true, true] },
+  { label: "Add and edit tasks, reminders and health records", values: [true, true, false] },
+  { label: "Assign tasks and see task photos", values: [true, true, false] },
   { label: "Invite, cancel or remove people", values: [true, false, false] },
 ];
 
 const FAQS = [
   { q: "Is Care Team free?", a: "Yes. Care Team is part of Hushku, which is free with no subscription. There’s no extra charge for adding people." },
-  { q: "Does everyone need the app?", a: "Yes. Each person needs a free Hushku account so their phone stays in sync. You invite them by username or email." },
-  { q: "What’s the difference between a caregiver and a viewer?", a: "Caregivers can help manage the pet’s care: tick things off, log care and add records. Viewers can see everything but can’t change it." },
+  { q: "Does everyone need the app?", a: "Yes. Each person needs a free Hushku account so their phone stays in sync. You invite them by name or username." },
+  { q: "What’s the difference between a Care Manager and a Caregiver?", a: "Caregivers help with daily care: they complete tasks, log activities and see the care plan and records. Care Managers can also add and edit tasks, reminders and health records." },
   { q: "Can I remove someone?", a: "Yes. The owner can remove any member or cancel a pending invite at any time from the Care Team screen." },
   { q: "How does a reminder from the team work?", a: "Tap the bell next to any task on Home and choose who to remind. They get a push notification like “Sarah reminded you to give Bella medication.”" },
   { q: "Does it work with more than one pet?", a: "Yes. Each pet has its own care team, so your sitter can help with the dog without seeing the cat. Switch pets at the top of Home." },
@@ -143,7 +144,7 @@ export default function CareTeamPage() {
             { icon: ArrowLeftRight, title: "Live on every phone", body: "Tick something off and it updates for the whole team in seconds." },
             { icon: UserCheck, title: "Done by, on every task", body: "See who walked, fed or medicated, without asking." },
             { icon: BellRing, title: "Reminders, not nagging", body: "Tap the bell on a task to send one person a gentle reminder." },
-            { icon: ShieldCheck, title: "Roles you control", body: "Caregivers help. Viewers watch. Only the owner invites or removes." },
+            { icon: ShieldCheck, title: "Roles you control", body: "Caregivers help. Care Managers organise. Only the owner invites or removes." },
           ].map((f) => (
             <li key={f.title} className="flex flex-col gap-3">
               <span className="grid h-12 w-12 place-items-center rounded-[14px] bg-brand-tint text-brand-text"><f.icon size={24} strokeWidth={1.75} aria-hidden /></span>
@@ -176,8 +177,8 @@ export default function CareTeamPage() {
           <SectionHeader eyebrow="How it works" title="Set up in under a minute." />
           <Steps
             items={[
-              { title: "Invite", body: "On Home, go to Care Team and tap Invite. Search for them by username or email." },
-              { title: "Choose a role", body: "Caregiver to help with care, or Viewer to follow along. They accept from their notifications." },
+              { title: "Invite", body: "On Home, go to Care Team and tap Invite. Search for them by name or username." },
+              { title: "Choose a role", body: "Caregiver to help with daily care, or Care Manager to run it with you. They accept from their notifications." },
               { title: "Care together", body: "Everyone sees the same checklist, records and reminders, with who did what." },
             ]}
           />
@@ -190,16 +191,16 @@ export default function CareTeamPage() {
           <SectionHeader eyebrow="Roles" title="Everyone gets the right access." lead="The owner decides who’s on the team and what they can do." />
           <div className="relative w-full overflow-x-auto">
             <table className="w-full min-w-[600px] border-separate border-spacing-0 text-[15px] leading-5">
-              <caption className="sr-only">What owners, caregivers and viewers can do</caption>
+              <caption className="sr-only">What owners, Care Managers and Caregivers can do</caption>
               <thead>
                 <tr>
                   <th scope="col" className="border-b border-separator p-4 text-left"><span className="sr-only">Permission</span></th>
                   {[
                     { name: "Owner", icon: PawPrint },
+                    { name: "Care Manager", icon: ClipboardList },
                     { name: "Caregiver", icon: HeartHandshake },
-                    { name: "Viewer", icon: Eye },
                   ].map((r) => (
-                    <th key={r.name} scope="col" className="w-[140px] border-b border-separator p-4 font-semibold text-label">
+                    <th key={r.name} scope="col" className="w-[150px] border-b border-separator p-4 font-semibold text-label">
                       <span className="inline-flex items-center gap-1.5"><r.icon size={16} className="text-brand-text" aria-hidden />{r.name}</span>
                     </th>
                   ))}

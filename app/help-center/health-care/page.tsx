@@ -30,9 +30,9 @@ export default function Page() {
     "title": "Set a care reminder",
     "steps": [
       "On Home, add a reminder.",
-      "Choose a type: feeding, water, walk, meds, vaccine or other.",
+      "Choose a type: walk, feeding, water, meds, vaccine, vet or other.",
       "Set a title, date and time.",
-      "Choose how often it repeats: none, daily, weekly or monthly. Add a note if you like.",
+      "Choose how often it repeats: none, daily, weekly or monthly. Assign it to someone, ask for a photo or add instructions if you like.",
       "Save it."
     ]
   },
@@ -68,11 +68,11 @@ export default function Page() {
     "body": "Share your pet’s care with family, a partner or a sitter.",
     "steps": [
       "Open Care team for your pet.",
-      "Tap Invite and search by username or email.",
-      "Choose a role: Caregiver or Viewer.",
+      "Tap Invite and search by name or username.",
+      "Choose a role: Care Manager or Caregiver.",
       "Send the invite. You can cancel pending invites or remove members later."
     ],
-    "note": "The owner manages the pet. Caregivers help with the daily care; viewers can see it."
+    "note": "The owner manages the pet. Caregivers help with the daily care; Care Managers can also edit tasks and health records."
   }
 ]}
       faqs={[

@@ -42,7 +42,7 @@ export const CATEGORIES: Category[] = [
           "Add photos, name, type, breed, age and what you’re looking for, then save.",
           "On Home, tap your pet’s name at the top to switch pets.",
         ],
-        more: "Each pet has its own reminders, records, weight, care team and listings. Pets you help look after on someone else’s care team appear in the same switcher, marked Caregiver or Viewer.",
+        more: "Each pet has its own reminders, records, weight, care team and listings. Pets you help look after on someone else’s care team appear in the same switcher, with your role.",
         demo: [
           {
             screen: "profile",
@@ -60,8 +60,8 @@ export const CATEGORIES: Category[] = [
             title: "Tell us about them",
             spots: [
               { at: "photos", label: "Photos" },
-              { at: "basics", label: "Name, type and breed" },
-              { at: "neutered", label: "Spayed or neutered" },
+              { at: "basics", label: "Name, type, breed and age" },
+              { at: "gender", label: "Gender" },
               { at: "looking-for", label: "What they’re looking for" },
             ],
           },
@@ -137,8 +137,8 @@ export const CATEGORIES: Category[] = [
         short: "Invite them to your pet’s Care Team. Their phone and yours then show the same checklist, reminders and records, and every task shows who did it.",
         steps: [
           "On Home, scroll to Care Team and tap it.",
-          "Tap +, then search for them by username or email.",
-          "Choose Caregiver or Viewer and tap Send Invite.",
+          "Tap +, search for them by name or username, and tap their name.",
+          "Choose Care Manager or Caregiver and tap Send Invite.",
           "They accept from Notifications. From then on, everything stays in sync.",
         ],
         note: "Each person uses their own Hushku account. Changes appear on every phone on the team in seconds.",
@@ -166,8 +166,16 @@ export const CATEGORIES: Category[] = [
             path: ["Home tab", "Care Team", "+"],
             title: "Invite them",
             spots: [
-              { at: "search", label: "Search by username or email" },
-              { at: "role", label: "Caregiver or Viewer" },
+              { at: "search", label: "Search by name or username" },
+              { at: "person", next: true, label: "Tap the person" },
+            ],
+          },
+          {
+            screen: "invite-role",
+            path: ["Home tab", "Care Team", "+", "Choose a person"],
+            title: "Choose their role",
+            spots: [
+              { at: "role", label: "Care Manager or Caregiver" },
               { at: "send", next: true, label: "Send Invite" },
             ],
           },
@@ -189,24 +197,27 @@ export const CATEGORIES: Category[] = [
       },
       {
         slug: "caregiver-vs-viewer",
-        keywords: "roles permissions access edit",
-        q: "What’s the difference between a caregiver and a viewer?",
-        short: "Caregivers can help manage a pet’s care: tick off tasks, log care and add records. Viewers can see everything but can’t change it.",
-        more: "Only the owner can invite people, cancel invites or remove members.",
+        keywords: "roles permissions access edit care manager caregiver viewer",
+        q: "What’s the difference between a Care Manager and a Caregiver?",
+        short: "Caregivers help with daily care: they see the care plan and records, complete tasks, log activities and get reminders. Care Managers can do all of that, and also add and edit tasks, reminders and health records, and assign tasks.",
+        more: "Only the owner can edit the pet’s profile, delete the pet, or invite and remove people.",
         demo: [
           {
-            screen: "invite-member",
-            path: ["Home tab", "Care Team", "+"],
+            screen: "invite-role",
+            path: ["Home tab", "Care Team", "+", "Choose a person"],
             title: "Choosing a role",
-            spots: [{ at: "role", label: "Caregiver or Viewer", body: "The hint under the buttons explains each role." }],
+            spots: [
+              { at: "role", label: "Care Manager or Caregiver" },
+              { at: "compare", label: "Compare roles", body: "Shows exactly what each role can do." },
+            ],
           },
           {
             screen: "care-team",
             path: ["Home tab", "Care Team"],
             title: "Roles on the team",
             spots: [
+              { at: "manager", label: "Care Manager" },
               { at: "caregiver", label: "Caregiver" },
-              { at: "viewer", label: "Viewer" },
             ],
           },
         ],
@@ -289,8 +300,8 @@ export const CATEGORIES: Category[] = [
         steps: [
           "Ask the person to download Hushku and create a free account.",
           "Open the Home tab, choose the pet, and tap Invite on the Care Team card.",
-          "Search for their username or email.",
-          "Choose Caregiver if they should log care, or Viewer if they only need to see it.",
+          "Search for their name or username.",
+          "Choose Caregiver if they help with daily care, or Care Manager if they should also manage tasks and health records.",
           "They accept the invite from their notifications.",
         ],
         related: ["how-do-i-sync-care-across-profiles", "is-hushku-free"],
@@ -321,7 +332,7 @@ export const CATEGORIES: Category[] = [
             path: ["Home tab", "Care Tasks", "+"],
             title: "Set it up",
             spots: [
-              { at: "type", label: "Type", body: "Feeding, water, walk, meds, vaccine or other." },
+              { at: "type", label: "Type", body: "Walk, feeding, water, meds, vaccine, vet or other." },
               { at: "schedule", label: "Date and time" },
               { at: "repeat", label: "Repeat", body: "None, daily, weekly or monthly." },
               { at: "header-action", label: "Save" },
@@ -537,13 +548,13 @@ export const CATEGORIES: Category[] = [
         slug: "how-are-mating-requests-kept-safe",
         keywords: "mating breeding stud safety",
         q: "How are mating requests kept safe?",
-        short: "Owners say whether their pet is spayed or neutered, and nothing is shared or matched automatically. The owner reviews every mating request first.",
+        short: "Owners looking for mating say whether their pet is spayed or neutered, and nothing is shared or matched automatically. The owner reviews every mating request first.",
         demo: [
           {
             screen: "add-pet",
             path: ["Profile tab", "Add Pet"],
             title: "Spayed or neutered",
-            spots: [{ at: "neutered", label: "Asked for every pet", body: "This helps keep mating requests safe." }],
+            spots: [{ at: "looking-for", label: "Choose Mating", body: "Hushku then asks whether your pet is spayed or neutered." }],
           },
         ],
         related: ["how-do-i-find-playdates", "how-do-i-block-or-report-someone"],
@@ -575,9 +586,9 @@ export const CATEGORIES: Category[] = [
             path: ["Discover tab", "Adopt", "A pet"],
             title: "Send a request",
             spots: [
-              { at: "why", label: "Their story" },
+              { at: "why", label: "What they’re like" },
               { at: "posted-by", label: "Who posted it" },
-              { at: "request", label: "Send adoption request" },
+              { at: "request", label: "Request to adopt" },
             ],
           },
         ],
@@ -606,6 +617,14 @@ export const CATEGORIES: Category[] = [
             spots: [
               { at: "kind", label: "Adoption or foster" },
               { at: "photos", label: "Photos" },
+              { at: "basics", label: "The basics" },
+            ],
+          },
+          {
+            screen: "post-listing-lower",
+            path: ["Discover tab", "Adopt or Foster", "+", "Scroll down"],
+            title: "Add the details",
+            spots: [
               { at: "how-long", label: "How long (for fosters)" },
               { at: "special-care", label: "Special care" },
               { at: "header-action", label: "Post" },
@@ -692,7 +711,14 @@ export const CATEGORIES: Category[] = [
             spots: [
               { at: "whose", label: "My pet" },
               { at: "photos", label: "Photos" },
-              { at: "last-seen", label: "Last seen" },
+            ],
+          },
+          {
+            screen: "lost-report-lower",
+            path: ["Alerts tab", "+", "Scroll down"],
+            title: "Where and when",
+            spots: [
+              { at: "last-seen", label: "Last seen", body: "Others see a circle, never your exact pin." },
               { at: "reward", label: "Reward (optional)" },
               { at: "header-action", label: "Post" },
             ],
@@ -714,7 +740,7 @@ export const CATEGORIES: Category[] = [
             spots: [
               { at: "whose", label: "A pet I’m helping", body: "A stray, a rescue, or a pet temporarily in your care." },
               { at: "photos", label: "Photos" },
-              { at: "last-seen", label: "Where you found them" },
+              { at: "last-seen", label: "When and where you found them" },
             ],
           },
         ],
@@ -838,10 +864,7 @@ export const CATEGORIES: Category[] = [
             screen: "privacy",
             path: ["Profile tab", "Settings", "Account privacy"],
             title: "Choose Private",
-            spots: [
-              { at: "privacy", label: "Public or Private" },
-              { at: "circle", label: "Who can add you to their Circle" },
-            ],
+            spots: [{ at: "privacy", label: "Public or Private", body: "Private means only people you approve see your pets and profile details." }],
           },
         ],
         related: ["what-is-the-circle", "can-people-see-my-location"],
@@ -851,7 +874,7 @@ export const CATEGORIES: Category[] = [
         keywords: "circle friends followers",
         q: "What is my Circle?",
         short: "Your Circle is the people you’ve met through Hushku and want to keep close. If your account is private, only your Circle sees your personal pets.",
-        more: "You choose who can add you: anyone, approval required, or nobody.",
+        more: "You choose who can add you in Settings, under Circle additions: anyone, approval required, or nobody. Private accounts always need approval.",
         demo: [
           {
             screen: "profile",
@@ -860,10 +883,10 @@ export const CATEGORIES: Category[] = [
             spots: [{ at: "circle", label: "People in your Circle", body: "Tap to see and manage them." }],
           },
           {
-            screen: "privacy",
-            path: ["Profile tab", "Settings", "Account privacy"],
+            screen: "circle-additions",
+            path: ["Profile tab", "Settings", "Circle additions"],
             title: "Who can add you",
-            spots: [{ at: "circle", label: "Anyone, approval required, or nobody" }],
+            spots: [{ at: "circle", label: "Approval required or nobody", body: "Public accounts can also choose anyone." }],
           },
         ],
         related: ["how-do-i-make-my-profile-private"],
@@ -896,8 +919,8 @@ export const CATEGORIES: Category[] = [
         short: "Go to Profile, Settings and tap Delete Account. This permanently deletes your account and all your data, including pets, care logs and Care Team access.",
         demo: [
           {
-            screen: "settings",
-            path: ["Profile tab", "Settings"],
+            screen: "settings-lower",
+            path: ["Profile tab", "Settings", "Scroll down"],
             title: "Delete Account",
             spots: [
               { at: "delete-row", label: "Delete Account", body: "You’ll be asked to confirm. This can’t be undone." },

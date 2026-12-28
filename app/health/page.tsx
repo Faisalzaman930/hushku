@@ -33,7 +33,7 @@ export default function HealthPage() {
         { label: "Care team", icon: Users },
       ]}
       screen="home"
-      screenCaption="Home. Bella’s care team, today’s care and what’s coming up."
+      screenCaption="Home. Bella’s Quick Logs and today’s Care Tasks."
       howTitle="One place for everyone who cares."
       how={[
         { icon: ClipboardList, title: "Today’s care", body: "A checklist of walks, meals and medication. Tick things off and see who did them: “Done by Sarah”." },

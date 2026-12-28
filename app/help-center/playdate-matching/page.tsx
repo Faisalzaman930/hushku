@@ -60,7 +60,7 @@ export default function Page() {
   {
     "id": "mating",
     "title": "Mating requests",
-    "body": "Mating requests work the same way, with extra care. Owners say whether their pet is spayed or neutered when they add it, and nothing is shared or matched automatically. The owner reviews every mating request first."
+    "body": "Mating requests work the same way, with extra care. Owners say whether their pet is spayed or neutered when they choose mating, and nothing is shared or matched automatically. The owner reviews every mating request first."
   }
 ]}
       faqs={[

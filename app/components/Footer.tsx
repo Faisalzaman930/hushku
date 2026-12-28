@@ -62,7 +62,7 @@ export default function Footer() {
     <footer className="bg-bg-2 px-4 pt-16 pb-8 md:px-8">
       <div className="mx-auto max-w-[1200px]">
         <div className="flex flex-col gap-10 border-b border-separator pb-10 lg:flex-row lg:justify-between">
-          <div className="flex max-w-[300px] flex-col items-start gap-3 text-brand">
+          <div className="flex max-w-[300px] flex-col items-start gap-3 text-accent">
             <Link href="/" aria-label="Hushku home">
               <HushkuLogo variant="horizontal" className="h-6 w-auto" title="" />
             </Link>

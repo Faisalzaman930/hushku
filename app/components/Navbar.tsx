@@ -108,7 +108,7 @@ export default function Navbar() {
         className={`sticky top-0 z-[200] w-full bg-white/[0.72] backdrop-blur-[20px] backdrop-saturate-[1.8] transition-shadow duration-200 ${scrolled ? "shadow-[0_1px_0_var(--color-separator)]" : ""}`}
       >
         <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-6 px-4 md:h-[52px] md:px-8">
-          <Link href="/" aria-label="Hushku home" className="flex items-center text-brand">
+          <Link href="/" aria-label="Hushku home" className="flex items-center text-accent">
             <HushkuLogo variant="horizontal" className="h-[22px] w-auto" title="" />
           </Link>
 

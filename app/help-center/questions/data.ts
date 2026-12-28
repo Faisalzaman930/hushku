@@ -136,7 +136,7 @@ export const CATEGORIES: Category[] = [
         q: "How do I share and sync my pet’s care with someone else?",
         short: "Invite them to your pet’s Care Team. Their phone and yours then show the same checklist, reminders and records, and every task shows who did it.",
         steps: [
-          "On Home, tap Manage next to Care Team.",
+          "On Home, scroll to Care Team and tap it.",
           "Tap +, then search for them by username or email.",
           "Choose Caregiver or Viewer and tap Send Invite.",
           "They accept from Notifications. From then on, everything stays in sync.",
@@ -149,12 +149,12 @@ export const CATEGORIES: Category[] = [
             title: "Start on Home",
             spots: [
               { at: "tab-home", start: true, label: "Home tab" },
-              { at: "care-team", next: true, label: "Care Team", body: "Tap Manage." },
+              { at: "todays-care", next: true, label: "Scroll down to Care Team" },
             ],
           },
           {
             screen: "care-team",
-            path: ["Home tab", "Care Team", "Manage"],
+            path: ["Home tab", "Care Team"],
             title: "Your pet’s care team",
             spots: [
               { at: "caregiver", label: "People already on the team" },
@@ -163,7 +163,7 @@ export const CATEGORIES: Category[] = [
           },
           {
             screen: "invite-member",
-            path: ["Home tab", "Care Team", "Manage", "+"],
+            path: ["Home tab", "Care Team", "+"],
             title: "Invite them",
             spots: [
               { at: "search", label: "Search by username or email" },
@@ -179,7 +179,7 @@ export const CATEGORIES: Category[] = [
           },
           {
             screen: "home-synced",
-            path: ["Their phone", "Home tab"],
+            path: ["Their phone", "Care Tasks", "Completed"],
             title: "In sync",
             spots: [{ at: "done-by", label: "Done by", body: "What you tick shows on their phone, with your name." }],
           },
@@ -196,16 +196,15 @@ export const CATEGORIES: Category[] = [
         demo: [
           {
             screen: "invite-member",
-            path: ["Home tab", "Care Team", "Manage", "+"],
+            path: ["Home tab", "Care Team", "+"],
             title: "Choosing a role",
             spots: [{ at: "role", label: "Caregiver or Viewer", body: "The hint under the buttons explains each role." }],
           },
           {
             screen: "care-team",
-            path: ["Home tab", "Care Team", "Manage"],
+            path: ["Home tab", "Care Team"],
             title: "Roles on the team",
             spots: [
-              { at: "owner", label: "Owner" },
               { at: "caregiver", label: "Caregiver" },
               { at: "viewer", label: "Viewer" },
             ],
@@ -266,16 +265,16 @@ export const CATEGORIES: Category[] = [
         slug: "how-do-i-remove-someone-from-my-care-team",
         keywords: "remove kick revoke cancel invite",
         q: "How do I remove someone from my pet’s care team?",
-        short: "Open Care Team from Home and tap Remove next to their name. You can also cancel a pending invite.",
+        short: "Open Care Team from Home and tap ⋯ next to their name, then Remove. You can also cancel an invite there.",
         note: "Only the pet’s owner can remove people.",
         demo: [
           {
             screen: "care-team",
-            path: ["Home tab", "Care Team", "Manage"],
+            path: ["Home tab", "Care Team"],
             title: "Remove or cancel",
             spots: [
               { at: "remove", label: "Remove", body: "Removes them from this pet’s team." },
-              { at: "pending", label: "Cancel a pending invite" },
+              { at: "pending", label: "Cancel an invite" },
             ],
           },
         ],
@@ -306,7 +305,7 @@ export const CATEGORIES: Category[] = [
         slug: "how-do-i-set-a-recurring-reminder",
         keywords: "reminder repeat daily weekly monthly medication meds feeding schedule alarm",
         q: "How do I set a recurring reminder?",
-        short: "On Home, tap + next to Today’s Care, choose a type and time, and set it to repeat daily, weekly or monthly.",
+        short: "On Home, tap + next to Care Tasks, choose a type and time, and set it to repeat daily, weekly or monthly.",
         demo: [
           {
             screen: "home",
@@ -314,12 +313,12 @@ export const CATEGORIES: Category[] = [
             title: "Start on Home",
             spots: [
               { at: "tab-home", start: true, label: "Home tab" },
-              { at: "add-reminder", next: true, label: "+ next to Today’s Care" },
+              { at: "add-reminder", next: true, label: "+ next to Care Tasks" },
             ],
           },
           {
             screen: "add-reminder",
-            path: ["Home tab", "Today’s Care", "+"],
+            path: ["Home tab", "Care Tasks", "+"],
             title: "Set it up",
             spots: [
               { at: "type", label: "Type", body: "Feeding, water, walk, meds, vaccine or other." },
@@ -336,15 +335,15 @@ export const CATEGORIES: Category[] = [
         slug: "how-do-i-log-a-walk-or-meal",
         keywords: "log walk fed food poop water quick log",
         q: "How do I log a walk or a meal?",
-        short: "Scroll down on Home to Quick Log and tap Fed, Watered, Poop or Walk. It’s logged with your name for the whole care team.",
+        short: "On Home, go to Quick Logs and tap Feed, Water, Poop or Walk. It’s logged with your name for the whole care team.",
         demo: [
           {
-            screen: "home-lower",
+            screen: "home",
             path: ["Home tab", "Scroll down"],
-            title: "Quick Log",
+            title: "Quick Logs",
             spots: [
               { at: "tab-home", start: true, label: "Home tab" },
-              { at: "quick-log", label: "One tap to log", body: "Fed, Watered, Poop or Walk." },
+              { at: "quick-log", label: "One tap to log", body: "Feed, Water, Poop or Walk." },
             ],
           },
         ],
@@ -407,17 +406,17 @@ export const CATEGORIES: Category[] = [
         slug: "how-do-i-track-flea-and-tick",
         keywords: "flea tick worming treatment nexgard",
         q: "How do I track flea and tick treatments?",
-        short: "Open Flea & Tick under Care & Health on Home and add a treatment with the date and how often it repeats. Hushku shows when the next one is due.",
+        short: "Open Parasite Prevention under Care & Health on Home and add a treatment with the date and how often it repeats. Hushku shows when the next one is due.",
         demo: [
           {
             screen: "home-lower",
             path: ["Home tab", "Scroll down"],
             title: "Care & Health",
-            spots: [{ at: "flea-row", next: true, label: "Flea & Tick" }],
+            spots: [{ at: "flea-row", next: true, label: "Parasite Prevention" }],
           },
           {
             screen: "flea-tick",
-            path: ["Home tab", "Care & Health", "Flea & Tick"],
+            path: ["Home tab", "Care & Health", "Parasite Prevention"],
             title: "Flea and tick",
             spots: [
               { at: "next", label: "Next treatment" },
@@ -432,17 +431,17 @@ export const CATEGORIES: Category[] = [
         slug: "how-do-i-track-heat-cycles",
         keywords: "heat season cycle female in heat",
         q: "How do I track my pet’s heat cycle?",
-        short: "Open Heat / Season under Care & Health on Home and log each cycle’s dates and symptoms. Hushku estimates when the next one is due.",
+        short: "Open Heat & Season under Care & Health on Home and log each cycle’s dates and symptoms. Hushku estimates when the next one is due.",
         demo: [
           {
             screen: "home-lower",
             path: ["Home tab", "Scroll down"],
             title: "Care & Health",
-            spots: [{ at: "heat-row", next: true, label: "Heat / Season" }],
+            spots: [{ at: "heat-row", next: true, label: "Heat & Season" }],
           },
           {
             screen: "heat-cycle",
-            path: ["Home tab", "Care & Health", "Heat / Season"],
+            path: ["Home tab", "Care & Health", "Heat & Season"],
             title: "Heat cycles",
             spots: [
               { at: "next", label: "Next estimated cycle" },

@@ -45,7 +45,7 @@ export function AnnouncementBar() {
   return (
     <div role="region" aria-label="Announcement" className="flex justify-center border-b border-separator bg-bg-2 px-4 py-2.5">
       <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-[13px] leading-[18px] text-label">
-        <span aria-hidden className="h-1.5 w-1.5 flex-none rounded-full bg-brand" />
+        <span aria-hidden className="h-1.5 w-1.5 flex-none rounded-full bg-accent" />
         The app is built. Coming soon to the App Store and Google Play.
         <Link href="/join" className="inline-flex items-center font-semibold text-brand-text hover:underline underline-offset-[3px]">
           Join the waitlist

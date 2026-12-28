@@ -12,33 +12,42 @@ export const TOURS: Record<string, TourStep[]> = {
       screen: "home",
       path: ["Home tab"],
       title: "Start on Home",
-      body: "Care Team lives on the Home tab. Everyone on the team sees this same screen for the pet.",
+      body: "Your pet’s day lives on the Home tab. Everyone on the team sees the same tasks and logs.",
       spots: [
         { at: "tab-home", start: true, label: "Home tab", body: "Tap Home in the bottom bar." },
-        { at: "care-team", next: true, label: "Care Team", body: "Who’s looking after this pet. Tap Manage to see the team and invite people." },
-        { at: "todays-care", label: "Today’s Care", body: "The day’s reminders as a shared checklist, with progress at the top." },
-        { at: "done-by", label: "Done by", body: "Every ticked task shows who did it." },
+        { at: "todays-care", label: "Care Tasks", body: "What’s still to do today, shared with the team, with progress at the top." },
+        { at: "quick-log", label: "Quick Logs", body: "One tap to log Feed, Water, Poop or Walk for the whole team." },
         { at: "nudge", label: "Remind someone", body: "The bell sends a care team member a reminder about this task." },
-        { at: "pet-switcher", label: "Switch pet", body: "Every pet you own or help with is here, each with its own team." },
+        { at: "pet-switcher", label: "Your pets", body: "Every pet you own or help with is here, each with its own team. Swipe or tap to switch." },
+      ],
+    },
+    {
+      screen: "home-lower",
+      path: ["Home tab", "Scroll down"],
+      title: "Find Care Team",
+      body: "Scroll down on Home to see who’s looking after this pet.",
+      spots: [
+        { at: "care-team", next: true, label: "Care Team", body: "Tap Care Team to see everyone and their role." },
+        { at: "invite", label: "Invite", body: "Owners can invite someone straight from here too." },
       ],
     },
     {
       screen: "care-team",
-      path: ["Home tab", "Care Team", "Manage"],
+      path: ["Home tab", "Care Team"],
       title: "Your pet’s care team",
       body: "Everyone connected to this pet, and their role.",
       spots: [
-        { at: "owner", label: "Owner", body: "Manages the pet and the team." },
+        { at: "owner", label: "This pet’s team", body: "How many people are on it, and how many are invited." },
         { at: "caregiver", label: "Caregiver", body: "Can help manage care: tick tasks, log care, add records." },
         { at: "viewer", label: "Viewer", body: "Can see the pet’s care but not change it." },
-        { at: "remove", label: "Remove", body: "The owner can remove anyone, any time." },
-        { at: "pending", label: "Pending invites", body: "Invites waiting for an answer. Cancel any time." },
+        { at: "remove", label: "More options", body: "The owner can tap ⋯ to change a role or remove someone." },
+        { at: "pending", label: "Invited", body: "People who haven’t answered yet. Tap ⋯ to cancel an invite." },
         { at: "header-action", next: true, label: "Invite", body: "Tap + to add someone." },
       ],
     },
     {
       screen: "invite-member",
-      path: ["Home tab", "Care Team", "Manage", "+"],
+      path: ["Home tab", "Care Team", "+"],
       title: "Invite someone",
       spots: [
         { at: "search", label: "Find them", body: "Search by username or email. They need a free Hushku account." },
@@ -59,7 +68,7 @@ export const TOURS: Record<string, TourStep[]> = {
     },
     {
       screen: "remind-sheet",
-      path: ["Home tab", "Today’s Care", "Bell on a task"],
+      path: ["Home tab", "Care Tasks", "Bell on a task"],
       title: "Remind someone about a task",
       body: "Running late? Tap the bell next to any task on Home.",
       spots: [
@@ -69,7 +78,7 @@ export const TOURS: Record<string, TourStep[]> = {
     },
     {
       screen: "home-synced",
-      path: ["Sarah’s phone", "Home tab"],
+      path: ["Sarah’s phone", "Care Tasks", "Completed"],
       title: "Done, and everyone knows",
       body: "Sarah’s phone, a moment after Faisal gave Bella her tablet.",
       spots: [{ at: "done-by", label: "Updated everywhere", body: "Ticked off on every phone on the team, with who did it." }],
@@ -90,15 +99,15 @@ export const TOURS: Record<string, TourStep[]> = {
       body: "Your pet’s day lives on the Home tab.",
       spots: [
         { at: "tab-home", start: true, label: "Home tab", body: "Tap Home in the bottom bar." },
-        { at: "pet-switcher", label: "Switch pet", body: "More than one pet? Choose whose day you’re looking at." },
-        { at: "todays-care", label: "Today’s Care", body: "Tick off reminders as you go. The bar shows how much is done." },
-        { at: "upcoming", label: "Upcoming", body: "Vaccines, vet visits, treatments and heat cycles coming up." },
-        { at: "add-reminder", next: true, label: "Add a reminder", body: "Tap + next to Today’s Care." },
+        { at: "pet-switcher", label: "Your pets", body: "More than one pet? Swipe or tap to choose whose day you’re looking at." },
+        { at: "todays-care", label: "Care Tasks", body: "Tick off tasks as you go. The ring shows how much is done." },
+        { at: "quick-log", label: "Quick Logs", body: "One tap to log Feed, Water, Poop or Walk. Logged with your name." },
+        { at: "add-reminder", next: true, label: "Add a reminder", body: "Tap + next to Care Tasks." },
       ],
     },
     {
       screen: "add-reminder",
-      path: ["Home tab", "Today’s Care", "+"],
+      path: ["Home tab", "Care Tasks", "+"],
       title: "Set a reminder",
       spots: [
         { at: "type", label: "Type", body: "Feeding, water, walk, meds, vaccine or other." },
@@ -106,20 +115,19 @@ export const TOURS: Record<string, TourStep[]> = {
         { at: "schedule", label: "Date and time" },
         { at: "repeat", label: "Repeat", body: "None, daily, weekly or monthly." },
         { at: "notes", label: "Notes", body: "Anything the care team should know." },
-        { at: "header-action", next: true, label: "Save", body: "It appears in Today’s Care for everyone on the team." },
+        { at: "header-action", next: true, label: "Save", body: "It appears in Care Tasks for everyone on the team." },
       ],
     },
     {
       screen: "home-lower",
       path: ["Home tab", "Scroll down"],
-      title: "Quick Log and Care & Health",
-      body: "Scroll down on Home for one-tap logging and every health tracker.",
+      title: "Care & Health",
+      body: "Scroll down on Home for every health tracker.",
       spots: [
-        { at: "quick-log", label: "Quick Log", body: "One tap to log Fed, Watered, Poop or Walk. Logged with your name." },
         { at: "weight-row", label: "Weight Tracker", body: "Current weight and this month’s change." },
         { at: "records-row", next: true, label: "Health Records", body: "Vaccinations, vet visits, medication and lab reports." },
-        { at: "flea-row", label: "Flea & Tick", body: "When the next treatment is due." },
-        { at: "heat-row", label: "Heat / Season", body: "For female pets: the next estimated cycle." },
+        { at: "flea-row", label: "Parasite Prevention", body: "When the next treatment is due." },
+        { at: "heat-row", label: "Heat & Season", body: "For female pets: the next estimated cycle." },
       ],
     },
     {
@@ -146,7 +154,7 @@ export const TOURS: Record<string, TourStep[]> = {
     },
     {
       screen: "flea-tick",
-      path: ["Home tab", "Care & Health", "Flea & Tick"],
+      path: ["Home tab", "Care & Health", "Parasite Prevention"],
       title: "Flea and tick treatments",
       spots: [
         { at: "next", label: "Next treatment", body: "The product, the date and how often it repeats: every one, two or three months." },
@@ -156,7 +164,7 @@ export const TOURS: Record<string, TourStep[]> = {
     },
     {
       screen: "heat-cycle",
-      path: ["Home tab", "Care & Health", "Heat / Season"],
+      path: ["Home tab", "Care & Health", "Heat & Season"],
       title: "Heat cycles",
       spots: [
         { at: "next", label: "Next cycle", body: "Estimated from past cycles." },

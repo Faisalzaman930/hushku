@@ -16,7 +16,7 @@ export type TourSpot = {
 
 export type TourStep = {
   screen: AppScreen;
-  /** How to reach this screen, e.g. ["Home tab", "Care Team", "Manage"]. */
+  /** How to reach this screen, e.g. ["Home tab", "Care Team", "+"]. */
   path?: string[];
   title: string;
   body?: string;

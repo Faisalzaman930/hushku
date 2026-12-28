@@ -368,8 +368,8 @@ export const CATEGORIES: Category[] = [
             spots: [
               { at: "header-action", label: "Add a record" },
               { at: "filter", label: "Filter by type" },
-              { at: "records", label: "Records with attachments and next due dates" },
-              { at: "shared", label: "Shared with your care team" },
+              { at: "coming-up", label: "What’s due next" },
+              { at: "records", label: "Records, with a paperclip for attachments" },
             ],
           },
         ],
@@ -417,11 +417,12 @@ export const CATEGORIES: Category[] = [
           {
             screen: "flea-tick",
             path: ["Home tab", "Care & Health", "Parasite Prevention"],
-            title: "Flea and tick",
+            title: "Parasite prevention",
             spots: [
-              { at: "next", label: "Next treatment" },
-              { at: "history", label: "Every dose, and who gave it" },
-              { at: "add", label: "Add Treatment" },
+              { at: "next", label: "On track, due or late" },
+              { at: "coming-up", label: "What’s due next" },
+              { at: "history", label: "Earlier doses" },
+              { at: "header-action", label: "Add a treatment" },
             ],
           },
         ],
@@ -445,8 +446,9 @@ export const CATEGORIES: Category[] = [
             title: "Heat cycles",
             spots: [
               { at: "next", label: "Next estimated cycle" },
+              { at: "calendar", label: "Expected dates on the calendar" },
               { at: "history", label: "Past cycles and symptoms" },
-              { at: "add", label: "Add Cycle" },
+              { at: "header-action", label: "Add a cycle" },
             ],
           },
         ],

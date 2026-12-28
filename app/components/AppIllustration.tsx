@@ -6,8 +6,8 @@ interface AppIllustrationProps {
 }
 
 const AppIllustration = ({ type, className = "" }: AppIllustrationProps) => {
-  const brandStart = "#E11D48";
-  const brandEnd = "#FB923C";
+  const brandStart = "#1C1C1E";
+  const brandEnd = "#007AFF";
 
   const renderIllustration = () => {
     switch (type) {

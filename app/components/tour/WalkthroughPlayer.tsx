@@ -118,7 +118,7 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
   useEffect(() => {
     new Set(beats.map((b) => b.screen)).forEach((s) => {
       const img = new window.Image();
-      img.src = `/app-screens/${s}.webp`;
+      img.src = `/app-ui/${s}.webp`;
     });
   }, [beats]);
 
@@ -247,7 +247,7 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
           type="button"
           onClick={() => (playing ? pause() : play())}
           aria-label={playing ? "Pause walkthrough" : ended ? "Replay walkthrough" : "Play walkthrough"}
-          className="relative w-[min(76vw,320px,calc((100svh-262px)*0.47))] min-w-[200px] md:w-[min(300px,calc((100svh-200px)*0.45))] shrink-0 cursor-pointer rounded-[46px] bg-[#1D1B19] p-2.5 shadow-[inset_0_0_0_2px_#3A3633,0_24px_60px_rgba(29,27,25,0.18)] outline-offset-4"
+          className="relative w-[min(76vw,320px,calc((100svh-262px)*0.47))] min-w-[200px] md:w-[min(300px,calc((100svh-200px)*0.45))] shrink-0 cursor-pointer rounded-[46px] bg-[#1C1C1E] p-2.5 shadow-[inset_0_0_0_2px_#3A3A3C,0_24px_60px_rgba(29,27,25,0.18)] outline-offset-4"
         >
           <div className="relative aspect-[393/852] overflow-hidden rounded-[36px] bg-white">
             {/* Screen layer: a new screen pushes in; the camera eases toward what's explained. */}
@@ -260,11 +260,11 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
                     : `translate(${(0.5 - cam.cx * cam.z) * 100}%, ${(0.5 - cam.cy * cam.z) * 100}%) scale(${cam.z})`,
                 }}
               >
-                <Image src={`/app-screens/${beat.screen}.webp`} alt={SCREEN_ALT[beat.screen]} fill unoptimized loading="eager" className="object-cover" />
+                <Image src={`/app-ui/${beat.screen}.webp`} alt={SCREEN_ALT[beat.screen]} fill unoptimized loading="eager" className="object-cover" />
                 {beat.box ? (
                   <span
                     aria-hidden
-                    className="absolute rounded-[10px] ring-2 ring-brand transition-all duration-500 motion-reduce:transition-none"
+                    className="absolute rounded-[10px] ring-2 ring-accent transition-all duration-500 motion-reduce:transition-none"
                     style={{
                       left: `calc(${beat.box[0]}% - 3px)`,
                       top: `calc(${beat.box[1]}% - 3px)`,
@@ -282,20 +282,20 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
                     style={{ left: `${beat.box[0] + beat.box[2] / 2}%`, top: `${beat.box[1] + beat.box[3] / 2}%` }}
                   >
                     <span
-                      className="absolute -top-5 -left-5 block h-10 w-10 rounded-full border-2 border-brand motion-safe:animate-[wt-ripple_var(--d)_ease-out_both]"
+                      className="absolute -top-5 -left-5 block h-10 w-10 rounded-full border-2 border-accent motion-safe:animate-[wt-ripple_var(--d)_ease-out_both]"
                       style={{ ["--d" as string]: `${beat.ms}ms`, animationPlayState: playing ? "running" : "paused" }}
                     />
                     <span
-                      className="absolute -top-[18px] -left-[18px] block h-9 w-9 rounded-full border-[3px] border-white bg-[#1D1B19]/30 shadow-[0_4px_12px_rgba(0,0,0,0.3)] motion-safe:animate-[wt-finger_var(--d)_cubic-bezier(.3,.7,.2,1)_both]"
+                      className="absolute -top-[18px] -left-[18px] block h-9 w-9 rounded-full border-[3px] border-white bg-[#1C1C1E]/30 shadow-[0_4px_12px_rgba(0,0,0,0.3)] motion-safe:animate-[wt-finger_var(--d)_cubic-bezier(.3,.7,.2,1)_both]"
                       style={{ ["--d" as string]: `${beat.ms}ms`, animationPlayState: playing ? "running" : "paused" }}
                     />
                   </span>
                 ) : null}
               </div>
             </div>
-            <span aria-hidden className="absolute top-2.5 left-1/2 z-10 h-[20px] w-[30%] -translate-x-1/2 rounded-full bg-[#1D1B19]" />
+            <span aria-hidden className="absolute top-2.5 left-1/2 z-10 h-[20px] w-[30%] -translate-x-1/2 rounded-full bg-[#1C1C1E]" />
             {!playing ? (
-              <span aria-hidden className="absolute inset-0 z-10 grid place-items-center bg-[#1D1B19]/10">
+              <span aria-hidden className="absolute inset-0 z-10 grid place-items-center bg-[#1C1C1E]/10">
                 <span className="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-label shadow-[0_8px_24px_rgba(29,27,25,0.25)]">
                   {ended ? <RotateCcw size={26} /> : <Play size={26} className="ml-1" fill="currentColor" />}
                 </span>
@@ -317,7 +317,7 @@ export default function WalkthroughPlayer({ steps, label = "App walkthrough" }: 
         <div className="mt-3 flex w-full gap-1" aria-hidden>
           {steps.map((s, c) => (
             <span key={c} className="h-1 flex-1 overflow-hidden rounded-full bg-separator">
-              <span className="block h-full rounded-full bg-brand" style={{ width: `${chapterProgress(c) * 100}%` }} />
+              <span className="block h-full rounded-full bg-accent" style={{ width: `${chapterProgress(c) * 100}%` }} />
             </span>
           ))}
         </div>

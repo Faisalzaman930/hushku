@@ -176,7 +176,7 @@ export default function CareTeamPage() {
           <SectionHeader eyebrow="How it works" title="Set up in under a minute." />
           <Steps
             items={[
-              { title: "Invite", body: "On Home, tap Manage next to Care Team, then Invite. Search for them by username or email." },
+              { title: "Invite", body: "On Home, go to Care Team and tap Invite. Search for them by username or email." },
               { title: "Choose a role", body: "Caregiver to help with care, or Viewer to follow along. They accept from their notifications." },
               { title: "Care together", body: "Everyone sees the same checklist, records and reminders, with who did what." },
             ]}

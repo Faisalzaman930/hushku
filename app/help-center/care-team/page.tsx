@@ -26,7 +26,7 @@ export default function Page() {
           title: "Invite someone",
           body: "Only the pet’s owner can invite people. The person you invite needs a Hushku account.",
           steps: [
-            "On Home, tap Manage next to Care Team.",
+            "On Home, scroll to Care Team and tap it.",
             "Tap the + at the top right.",
             "Search by username or email and choose the person.",
             "Choose a role: Caregiver or Viewer.",
@@ -50,17 +50,17 @@ export default function Page() {
         {
           id: "together",
           title: "Care together",
-          body: "Tick off tasks in Today’s Care and use Quick Log for meals, water, walks and potty breaks. Each task shows who did it, and changes appear on everyone’s phone straight away.",
+          body: "Tick off tasks in Care Tasks and use Quick Logs for meals, water, walks and potty breaks. Completed tasks show who did them, and changes appear on everyone’s phone straight away.",
         },
         {
           id: "remind",
           title: "Remind someone about a task",
-          steps: ["On Home, tap the bell next to a task in Today’s Care.", "Choose who to remind.", "Tap Send reminder. They get a push notification, and the bell gives a little shake to confirm."],
+          steps: ["On Home, tap the bell next to a task in Care Tasks.", "Choose who to remind.", "Tap Send Reminder. They get a push notification, and the bell gives a little shake to confirm."],
         },
         {
           id: "manage",
           title: "Remove someone or cancel an invite",
-          body: "Open Care Team from Home. As the owner, tap Remove next to a member, or Cancel next to a pending invite.",
+          body: "Open Care Team from Home. As the owner, tap ⋯ next to a member to remove them, or next to an invite to cancel it.",
           note: "Each pet has its own care team. Adding someone to your dog’s team doesn’t give them access to your other pets.",
         },
         {

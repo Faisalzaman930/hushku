@@ -20,28 +20,29 @@ const STARTS: Record<string, AppScreen> = {
 };
 
 /** Crumbs that just set the scene ("Their phone") or name a section already in view. */
-const SKIP = new Set(["How will you use Hushku?", "Shelter profile", "Their phone", "Sarah’s phone", "Manage", "Today’s Care", "A listing", "The listing", "Adoption", "Care & Health", "Pets"]);
+const SKIP = new Set(["How will you use Hushku?", "Shelter profile", "Their phone", "Sarah’s phone", "Manage", "Care Tasks", "Completed", "A listing", "The listing", "Adoption", "Care & Health", "Pets"]);
 
 /** On screen X, tapping crumb Y happens at hotspot `at` and opens screen `to`. */
 const TAPS: Partial<Record<AppScreen, Record<string, { at: string | Box; to: AppScreen; label?: string }>>> = {
   home: {
-    "Care Team": { at: [72, 20.4, 22, 6], to: "care-team", label: "Tap Manage next to Care Team" },
-    "+": { at: "add-reminder", to: "add-reminder", label: "Tap + next to Today’s Care" },
+    "Care Team": { at: "todays-care", to: "home-lower", label: "Scroll down to Care Team" },
+    "+": { at: "add-reminder", to: "add-reminder", label: "Tap + next to Care Tasks" },
     "Bell on a task": { at: "nudge", to: "remind-sheet", label: "Tap the bell next to a task" },
     Bell: { at: "notifications", to: "notifications", label: "Tap the bell at the top" },
     Notifications: { at: "notifications", to: "notifications", label: "Tap the bell at the top" },
-    "Pet name": { at: "pet-switcher", to: "pet-switcher", label: "Tap your pet’s name" },
-    "Scroll down": { at: "upcoming", to: "home-lower", label: "Scroll down" },
-    "Health Records": { at: "upcoming", to: "home-lower", label: "Scroll down to Care & Health" },
-    "Weight Tracker": { at: "upcoming", to: "home-lower", label: "Scroll down to Care & Health" },
-    "Flea & Tick": { at: "upcoming", to: "home-lower", label: "Scroll down to Care & Health" },
-    "Heat / Season": { at: "upcoming", to: "home-lower", label: "Scroll down to Care & Health" },
+    "Pet name": { at: "pet-switcher", to: "pet-switcher", label: "Tap your pet" },
+    "Scroll down": { at: "todays-care", to: "home-lower", label: "Scroll down" },
+    "Health Records": { at: "todays-care", to: "home-lower", label: "Scroll down to Care & Health" },
+    "Weight Tracker": { at: "todays-care", to: "home-lower", label: "Scroll down to Care & Health" },
+    "Parasite Prevention": { at: "todays-care", to: "home-lower", label: "Scroll down to Care & Health" },
+    "Heat & Season": { at: "todays-care", to: "home-lower", label: "Scroll down to Care & Health" },
   },
   "home-lower": {
+    "Care Team": { at: "care-team", to: "care-team", label: "Tap Care Team" },
     "Health Records": { at: "records-row", to: "health-records" },
     "Weight Tracker": { at: "weight-row", to: "weight" },
-    "Flea & Tick": { at: "flea-row", to: "flea-tick" },
-    "Heat / Season": { at: "heat-row", to: "heat-cycle" },
+    "Parasite Prevention": { at: "flea-row", to: "flea-tick" },
+    "Heat & Season": { at: "heat-row", to: "heat-cycle" },
   },
   welcome: {},
   role: {

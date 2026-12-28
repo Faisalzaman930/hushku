@@ -32,7 +32,7 @@ export function Section({
       className={cx(
         "px-4 py-16 md:px-8 md:py-24 lg:py-32",
         alt && "bg-bg-2",
-        dark && "bg-[#0F0E0D] text-[#F5F2EE]",
+        dark && "bg-[#0E0F12] text-[#F5F5F7]",
         className,
       )}
     >
@@ -69,11 +69,11 @@ export function SectionHeader({
   return (
     <div className={cx("flex max-w-[880px] flex-col gap-3", align === "center" ? "mx-auto items-center text-center" : "items-start")}>
       {eyebrow ? (
-        <p className={cx("text-[15px] font-semibold leading-5", dark ? "text-[#FF7A90]" : "text-brand-text")}>{eyebrow}</p>
+        <p className={cx("text-[15px] font-semibold leading-5", dark ? "text-[#FFFFFF]" : "text-brand-text")}>{eyebrow}</p>
       ) : null}
-      <Tag className={cx("font-semibold text-balance", sizes[size], dark ? "text-[#F5F2EE]" : "text-label")}>{title}</Tag>
+      <Tag className={cx("font-semibold text-balance", sizes[size], dark ? "text-[#F5F5F7]" : "text-label")}>{title}</Tag>
       {lead ? (
-        <p className={cx("mt-2 max-w-[640px] text-[19px] leading-[1.45] tracking-[-0.006em] text-pretty lg:text-[21px]", dark ? "text-[#ABA49C]" : "text-label-2")}>
+        <p className={cx("mt-2 max-w-[640px] text-[19px] leading-[1.45] tracking-[-0.006em] text-pretty lg:text-[21px]", dark ? "text-[#AEAEB2]" : "text-label-2")}>
           {lead}
         </p>
       ) : null}
@@ -153,14 +153,14 @@ export type AppScreen =
 
 export const SCREEN_ALT: Record<AppScreen, string> = {
   welcome: "Hushku app welcome screen with Create Account, Google and Apple sign-in",
-  home: "Hushku Home screen: Bella’s care team, today’s care checklist and upcoming reminders",
-  "home-synced": "Hushku Home on a care team member’s phone: Heartworm tablet ticked, done by Faisal",
+  home: "Hushku Home screen: Bella’s photo with Luna and Pepper beside it, Quick Logs for feed, water, poop and walk, and today’s Care Tasks",
+  "home-synced": "Completed Care Tasks on a care team member’s phone: Heartworm tablet, done by Faisal",
   discover: "Hushku Discover feed showing Bruno, a French Bulldog looking for a playdate",
   "pet-profile": "Bruno’s pet profile in Hushku with a Send playdate invite button",
   alerts: "Hushku Alerts: Luna, a lost Ragdoll, last seen two hours ago",
   messages: "Hushku Messages inbox",
   chat: "A Hushku chat planning a playdate after a request was accepted",
-  "care-team": "Hushku Care Team screen: an owner, a caregiver, a viewer and a pending invite",
+  "care-team": "Bella’s Care Team screen: a caregiver, a viewer and someone invited",
   "invite-member": "Inviting Sarah to a pet’s care team as a Caregiver",
   notifications: "Hushku notifications: a care team invite, a care reminder and a playdate invite",
   "remind-sheet": "Send a reminder sheet: choosing which care team member to remind about Heartworm tablet",
@@ -181,7 +181,7 @@ export const SCREEN_ALT: Record<AppScreen, string> = {
   "add-pet": "Add your pet: photos, name, type, breed, spayed or neutered and what you’re looking for",
   privacy: "Account privacy: public or private, who can add you to their Circle, blocked accounts",
   "notification-settings": "Notification settings with switches for each kind of notification",
-  "home-lower": "Hushku Home scrolled down: Quick Log buttons and the Care & Health list",
+  "home-lower": "Hushku Home scrolled down: the Care Team and cards for weight, health records, parasite prevention and heat",
   "flea-tick": "Flea and tick tracker with the next treatment and history",
   "heat-cycle": "Heat and season tracker with the next estimated cycle and history",
   "discover-adopt": "Discover’s Adopt tab with pets looking for a home nearby",
@@ -213,17 +213,17 @@ export function Device({
   const t = tilt === "left" ? "motion-safe:-rotate-[4deg]" : tilt === "right" ? "motion-safe:rotate-[4deg]" : "";
   return (
     <DeviceMotion className={cx("h-fit shrink-0 self-center", t, className)} delay={delay} onLoad={priority} radius={size === "sm" ? "rounded-[38px]" : "rounded-[46px]"}>
-      <div className={cx("relative bg-[#1D1B19] shadow-[inset_0_0_0_2px_#3A3633,0_0_0_1px_rgba(255,255,255,0.08),0_24px_60px_rgba(29,27,25,0.18)]", w)}>
+      <div className={cx("relative bg-[#1C1C1E] shadow-[inset_0_0_0_2px_#3A3A3C,0_0_0_1px_rgba(255,255,255,0.08),0_24px_60px_rgba(29,27,25,0.18)]", w)}>
         <div className={cx("relative aspect-[393/852] overflow-hidden bg-bg-2", r)}>
           <Image
-            src={`/app-screens/${screen}.webp`}
+            src={`/app-ui/${screen}.webp`}
             alt={SCREEN_ALT[screen]}
             fill
             sizes={size === "sm" ? "220px" : "280px"}
             priority={priority}
             className="object-cover"
           />
-          <span aria-hidden className="absolute top-2.5 left-1/2 h-[22px] w-[30%] -translate-x-1/2 rounded-full bg-[#1D1B19]" />
+          <span aria-hidden className="absolute top-2.5 left-1/2 h-[22px] w-[30%] -translate-x-1/2 rounded-full bg-[#1C1C1E]" />
         </div>
       </div>
     </DeviceMotion>
@@ -246,7 +246,7 @@ export function StoreStatus({ className = "", dark = false }: { className?: stri
   return (
     <ul aria-label="Availability" className={cx("flex flex-wrap justify-center gap-3", className)}>
       {["App Store", "Google Play"].map((s) => (
-        <li key={s} className={cx("flex min-h-12 min-w-[136px] flex-col justify-center rounded-[14px] px-5 py-1.5 text-left", dark ? "bg-[#F5F2EE] text-[#1D1B19]" : "bg-label text-white")}>
+        <li key={s} className={cx("flex min-h-12 min-w-[136px] flex-col justify-center rounded-[14px] px-5 py-1.5 text-left", dark ? "bg-[#F5F5F7] text-[#1C1C1E]" : "bg-label text-white")}>
           <span className="text-[11px] font-medium leading-[14px] opacity-80">Coming soon on</span>
           <span className="text-[17px] font-semibold leading-[22px] tracking-[-0.01em]">{s}</span>
         </li>

@@ -177,7 +177,7 @@ export default function Home() {
             title="Lost, then found."
             lead="Post a report in a minute: photos, when and roughly where they were last seen, and a reward if you like. People nearby see it in the Alerts tab and can reach you in the app."
           >
-            <TextLink href="/lost-and-found" className="!text-[#FF7A90]">How reports work</TextLink>
+            <TextLink href="/lost-and-found" className="!text-[#FFFFFF]">How reports work</TextLink>
           </SectionHeader>
           <div className="flex justify-center">
             <Device screen="alerts" />

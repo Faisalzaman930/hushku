@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 const guides = [
   { icon: UsersRound, title: "Care Team", href: "/help-center/care-team", desc: "Invite family or a sitter, choose roles and remind each other." },
-  { icon: HeartPulse, title: "Health and care", href: "/help-center/health-care", desc: "Reminders, Quick Log, weight, records, flea and tick, heat cycles." },
+  { icon: HeartPulse, title: "Health and care", href: "/help-center/health-care", desc: "Reminders, Quick Logs, weight, records, flea and tick, heat cycles." },
   { icon: PawPrint, title: "Playdates", href: "/help-center/playdate-matching", desc: "Find pets nearby, use filters and send a playdate or walk invite." },
   { icon: Home, title: "Adoption and fostering", href: "/help-center/adoption-fostering", desc: "Adopt, foster, or post your own listing and choose an adopter." },
   { icon: Bell, title: "Lost and found", href: "/help-center/lost-and-found", desc: "Report a lost or found pet, get in touch, mark as found." },

@@ -34,7 +34,7 @@ export default function Page() {
     "title": "Add your pet",
     "steps": [
       "Choose the pet type and add a name, breed, age and gender.",
-      "Say whether your pet is spayed or neutered. This helps keep mating requests safe.",
+      "If you choose mating, say whether your pet is spayed or neutered. This helps keep mating requests safe.",
       "Add photos and a few traits that describe their personality.",
       "Pick what you’re looking for: walks, playdates, mating or adoption."
     ],
@@ -43,7 +43,7 @@ export default function Page() {
   {
     "id": "privacy",
     "title": "Public or private",
-    "body": "In Settings, choose your account privacy. Public means anyone on Hushku can see your profile and pets. Private means your personal pets are only visible to people in your Circle."
+    "body": "In Settings, choose your account privacy. Public means anyone on Hushku can see your profile and pets. Private means only people you approve can see your pets and profile details."
   },
   {
     "id": "circle",

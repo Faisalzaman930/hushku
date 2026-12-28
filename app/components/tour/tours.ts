@@ -38,8 +38,8 @@ export const TOURS: Record<string, TourStep[]> = {
       body: "Everyone connected to this pet, and their role.",
       spots: [
         { at: "owner", label: "This pet’s team", body: "How many people are on it, and how many are invited." },
-        { at: "caregiver", label: "Caregiver", body: "Can help manage care: tick tasks, log care, add records." },
-        { at: "viewer", label: "Viewer", body: "Can see the pet’s care but not change it." },
+        { at: "manager", label: "Care Manager", body: "Manages care with you: tasks, reminders and health records." },
+        { at: "caregiver", label: "Caregiver", body: "Helps with daily care: completes tasks and logs activities." },
         { at: "remove", label: "More options", body: "The owner can tap ⋯ to change a role or remove someone." },
         { at: "pending", label: "Invited", body: "People who haven’t answered yet. Tap ⋯ to cancel an invite." },
         { at: "header-action", next: true, label: "Invite", body: "Tap + to add someone." },
@@ -50,9 +50,19 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Home tab", "Care Team", "+"],
       title: "Invite someone",
       spots: [
-        { at: "search", label: "Find them", body: "Search by username or email. They need a free Hushku account." },
-        { at: "person", label: "Check it’s them", body: "Tap Change to pick someone else." },
-        { at: "role", label: "Choose a role", body: "Caregiver to help, or Viewer to follow along." },
+        { at: "search", label: "Find them", body: "Search by name or username. They need a free Hushku account." },
+        { at: "person", next: true, label: "Tap the person", body: "Check the name and username first." },
+      ],
+    },
+    {
+      screen: "invite-role",
+      path: ["Home tab", "Care Team", "+", "Choose a person"],
+      title: "Choose their role",
+      spots: [
+        { at: "manager", label: "Care Manager", body: "Manages the pet’s care, tasks and health records." },
+        { at: "caregiver", label: "Caregiver", body: "Helps with daily care, completes tasks and logs activities." },
+        { at: "compare", label: "Compare roles", body: "See exactly what each role can do." },
+        { at: "private", label: "Only this pet", body: "They won’t see your account or your other pets." },
         { at: "send", next: true, label: "Send Invite", body: "They’re notified straight away." },
       ],
     },
@@ -110,11 +120,11 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Home tab", "Care Tasks", "+"],
       title: "Set a reminder",
       spots: [
-        { at: "type", label: "Type", body: "Feeding, water, walk, meds, vaccine or other." },
+        { at: "type", label: "Type", body: "Walk, feeding, water, meds, vaccine, vet or other." },
         { at: "title", label: "Title", body: "For example, Heartworm tablet." },
         { at: "schedule", label: "Date and time" },
         { at: "repeat", label: "Repeat", body: "None, daily, weekly or monthly." },
-        { at: "notes", label: "Notes", body: "Anything the care team should know." },
+        { at: "team", label: "Care Team", body: "Assign it to someone, or leave it for anyone. You can also ask for a photo, and add instructions further down." },
         { at: "header-action", next: true, label: "Save", body: "It appears in Care Tasks for everyone on the team." },
       ],
     },
@@ -204,6 +214,7 @@ export const TOURS: Record<string, TourStep[]> = {
         { at: "distance", label: "Distance" },
         { at: "type", label: "Dogs or cats" },
         { at: "breed", label: "Breed" },
+        { at: "age", label: "Age and gender" },
         { at: "apply", next: true, label: "Show results", body: "Then tap a pet to open its profile." },
       ],
     },
@@ -223,7 +234,7 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Pet profile", "Send playdate invite"],
       title: "Confirm your invite",
       spots: [
-        { at: "what-happens", label: "What happens next", body: "The owner sees your invite. If they accept, a chat opens." },
+        { at: "what-happens", label: "What happens next", body: "The owner is notified. If they accept, a chat opens." },
         { at: "send", next: true, label: "Send", body: "You can withdraw it any time before it’s accepted." },
       ],
     },
@@ -265,11 +276,11 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Discover tab", "Adopt", "Tap a pet"],
       title: "Meet the pet",
       spots: [
-        { at: "type", label: "Adoption or foster" },
-        { at: "why", label: "Their story", body: "Why they need a home, and what they’re like." },
+        { at: "type", label: "The basics", body: "Breed, age and roughly where they are." },
+        { at: "why", label: "Meet the pet", body: "What they’re like. Why they need a home is further down." },
         { at: "good-to-know", label: "Good to know", body: "Vaccinations, special care and other details." },
         { at: "posted-by", label: "Posted by", body: "A person or a shelter. Verified shelters show a badge." },
-        { at: "request", label: "Send an adoption request", body: "The poster reviews requests and chooses who to talk to." },
+        { at: "request", label: "Request to adopt", body: "The poster reviews requests and chooses who to talk to." },
       ],
     },
     {
@@ -277,9 +288,18 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Discover tab", "Adopt or Foster", "+"],
       title: "Post your own listing",
       spots: [
-        { at: "kind", label: "Adoption or foster" },
+        { at: "kind", label: "Adoption or foster", body: "Tap + in Adopt to post for adoption, or in Foster to find a foster." },
+        { at: "who", label: "Who it’s for", body: "One of your pets, or a pet you’re helping." },
         { at: "photos", label: "Photos" },
-        { at: "basics", label: "The basics", body: "Name, type, breed, age, gender and size." },
+        { at: "basics", label: "The basics", body: "Name, type, breed, age, gender and vaccinations." },
+      ],
+    },
+    {
+      screen: "post-listing-lower",
+      path: ["Discover tab", "Adopt or Foster", "+", "Scroll down"],
+      title: "Add the details",
+      spots: [
+        { at: "about", label: "About your pet", body: "Routine, temperament and what to expect." },
         { at: "how-long", label: "How long", body: "For fosters: how long you need someone." },
         { at: "special-care", label: "Special care", body: "Medication, no stairs, anything a carer needs to know." },
         { at: "header-action", label: "Post", body: "It appears in Discover and on your profile." },
@@ -299,8 +319,7 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Profile tab", "Your listings", "A listing", "Adoption"],
       title: "Choose who to talk to",
       spots: [
-        { at: "summary", label: "Who’s interested" },
-        { at: "new", label: "Accept or decline", body: "Accepting opens a chat so you can get to know each other." },
+        { at: "new", label: "New requests: accept or decline", body: "Accepting opens a chat so you can get to know each other." },
         { at: "choose", label: "Choose as adopter", body: "When you’ve found the right home, choose them. The listing closes." },
       ],
     },
@@ -325,7 +344,7 @@ export const TOURS: Record<string, TourStep[]> = {
       body: "Shelter animals appear in Adopt and Foster, with the shelter’s name on each listing.",
       spots: [
         { at: "posted-by", label: "Posted by the shelter", body: "Tap to see the shelter’s profile and all its animals." },
-        { at: "request", label: "Send a request", body: "When the shelter accepts, a chat opens." },
+        { at: "request", label: "Request to adopt", body: "When the shelter accepts, a chat opens." },
       ],
     },
     {
@@ -351,7 +370,7 @@ export const TOURS: Record<string, TourStep[]> = {
       spots: [
         { at: "kind", label: "Adoption or foster" },
         { at: "photos", label: "Photos" },
-        { at: "special-care", label: "Special care" },
+        { at: "basics", label: "The basics" },
       ],
     },
   ],
@@ -378,7 +397,14 @@ export const TOURS: Record<string, TourStep[]> = {
         { at: "whose", label: "Whose pet?", body: "Your pet, or a pet you’re helping: a stray or a rescue." },
         { at: "photos", label: "Photos" },
         { at: "markings", label: "Colour or markings" },
-        { at: "last-seen", label: "Last seen", body: "Roughly where and when. Choose Not sure if you don’t know." },
+      ],
+    },
+    {
+      screen: "lost-report-lower",
+      path: ["Alerts tab", "+", "Scroll down"],
+      title: "Where and when",
+      spots: [
+        { at: "last-seen", label: "Last seen", body: "The date, the time if you know it, and the area. Others see a circle, never your exact pin." },
         { at: "reward", label: "Offer a reward", body: "Optional." },
         { at: "header-action", label: "Post", body: "People nearby see it in Alerts and get a lost pet alert." },
       ],
@@ -408,7 +434,7 @@ export const TOURS: Record<string, TourStep[]> = {
       screen: "notification-settings",
       path: ["Profile tab", "Settings", "Notifications"],
       title: "Lost alerts",
-      spots: [{ at: "toggles", label: "Lost alerts", body: "On by default. Hushku tells you when a pet is reported lost nearby." }],
+      spots: [{ at: "toggles", label: "Lost and found alerts", body: "On by default. Hushku tells you when a pet is reported lost nearby." }],
     },
   ],
 
@@ -459,13 +485,13 @@ export const TOURS: Record<string, TourStep[]> = {
     },
     {
       screen: "add-pet",
-      path: ["Sign up", "Add your pet"],
+      path: ["Profile tab", "Add Pet"],
       title: "Add your pet",
       spots: [
         { at: "photos", label: "Photos" },
-        { at: "basics", label: "Name, type and breed" },
-        { at: "neutered", label: "Spayed or neutered", body: "This helps keep mating requests safe." },
-        { at: "looking-for", label: "What you’re looking for", body: "Walks, playdates, mating or adoption." },
+        { at: "basics", label: "Name, type, breed and age" },
+        { at: "gender", label: "Gender" },
+        { at: "looking-for", label: "What you’re looking for", body: "Playdates, walks, mating or adoption. Choose Mating and Hushku asks if your pet is spayed or neutered." },
       ],
     },
     {
@@ -497,9 +523,14 @@ export const TOURS: Record<string, TourStep[]> = {
       path: ["Profile tab", "Settings", "Account privacy"],
       title: "Choose who sees what",
       spots: [
-        { at: "privacy", label: "Public or private", body: "Private means only your Circle sees your personal pets." },
-        { at: "circle", label: "Who can add you to their Circle", body: "Anyone, approval required, or nobody." },
+        { at: "privacy", label: "Public or private", body: "Private means only people you approve see your pets and profile details." },
       ],
+    },
+    {
+      screen: "circle-additions",
+      path: ["Profile tab", "Settings", "Circle additions"],
+      title: "Choose who can add you",
+      spots: [{ at: "circle", label: "Who can add you to their Circle", body: "Approval required or nobody. Public accounts can also choose anyone." }],
     },
     {
       screen: "notification-settings",

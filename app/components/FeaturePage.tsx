@@ -22,6 +22,8 @@ export interface FeaturePageProps {
   related?: { title: string; href: string; body?: string; icon?: LucideIcon }[];
   /** Walkthrough key (see tour/tours.ts) and its full help guide. */
   tour?: { key: string; guide: string; steps?: number };
+  /** Short YouTube video shown under the hero. */
+  video?: { id: string; title: string; heading: string; lead?: string };
 }
 
 /**
@@ -64,6 +66,25 @@ export default function FeaturePage(p: FeaturePageProps) {
           </figure>
         </div>
       </Section>
+
+      {p.video ? (
+        <Section id="video" className="!pt-0">
+          <div className="flex flex-col gap-10">
+            <SectionHeader eyebrow="Watch" title={p.video.heading} lead={p.video.lead} />
+            <div className="mx-auto aspect-video w-full max-w-[960px] overflow-hidden rounded-3xl bg-surface ring-1 ring-separator">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${p.video.id}?rel=0`}
+                title={p.video.title}
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="h-full w-full border-0"
+              />
+            </div>
+          </div>
+        </Section>
+      ) : null}
 
       <Section alt>
         <div className="flex flex-col gap-12">

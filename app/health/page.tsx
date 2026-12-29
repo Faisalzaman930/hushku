@@ -19,6 +19,12 @@ export default function HealthPage() {
   return (
     <FeaturePage
       tour={{ key: "health-care", guide: "/help-center/health-care" }}
+      video={{
+        id: "ie6pcet3hSQ",
+        title: "Health & care with Hushku",
+        heading: "Health & care with Hushku.",
+        lead: "See how reminders, weight, health records and your care team work together, in under two minutes.",
+      }}
       slug="health"
       eyebrow="Health & care"
       title="Their whole health, in your pocket."
